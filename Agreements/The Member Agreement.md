@@ -4,7 +4,7 @@ This is what we commit to one another. By signing, we become members of the ARC.
 
 ## The ground we share
 
-We are here to love what is true, together. From that comes a longing for an intimate planetary culture, in which people and the Earth come into alignment around that love. The ARC is one response to that longing. The purpose of the ARC is to build planetary infrastructure for delivering attuned loving presence to anyone who needs it.
+We are here to love what is true, together. From that comes a longing for an intimate planetary culture: a culture organized around the love of what is true, in which every person and the Earth are seen, felt and valued. The ARC is one response to that longing. The purpose of the ARC is to build planetary infrastructure for delivering attuned loving presence to anyone who needs it.
 
 The Logos names the ground that the ARC grows out of. We aren't expected to agree with every claim it makes in order to participate in the ARC. We read it for recognition, and when something in it doesn't ring true, we are invited to bring that into relationship.
 
@@ -12,7 +12,7 @@ We take this network, its practice, its people, its integrity, and what is creat
 
 ## How the ARC holds together
 
-The ARC is organized in circles, each held within a larger one. The ARC as a whole is a circle too, held within the larger circle of the Earth. Its purpose is one facet of realizing an intimate planetary culture. Its source is the Source of the ARC, currently Daniel Thorson. The Source of the ARC answers to a Safeguarding Council that sits outside the circles.
+The ARC is organized in circles, each held within a larger one. The ARC as a whole is a circle too, held within the larger circle of the Earth. Its purpose is one facet of realizing an intimate planetary culture. Its source is the Source of the ARC, currently Daniel Thorson. The Source of the ARC answers to a Safeguarding Council that sits outside the ARC.
 
 Within the ARC, every circle has a purpose and a single source, the person who sources it. Every circle sits inside a larger one, and its purpose is always one facet of realizing that larger purpose. Each circle and each space has a source.
 

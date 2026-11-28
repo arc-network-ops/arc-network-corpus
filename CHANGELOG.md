@@ -43,7 +43,7 @@ Released December 3, 2026. Compared with version 1.
 - The knock replaces the entry conversation as the way into the ARC.
 - Each circle has one source. Others who share the work take named roles.
 - Recording and keeping have their own agreement, signed together with the Member Agreement.
-- The Safeguarding Council sits outside the circles. A concern about the Source of the ARC goes to the Safeguarding Council. A concern about anyone else goes to the Stewardship circle, until the Safeguarding circle is active.
+- The Safeguarding Council sits outside the ARC. A concern about the Source of the ARC goes to the Safeguarding Council. A concern about anyone else goes to the Stewardship circle, until the Safeguarding circle is active.
 - The Member Agreement is shorter: ten agreements.
 - Signing the Member Agreement and the Recording and Artifacts Agreement together makes you a member.
 - The Source of the ARC records by default wherever the Source is in the ARC, and a dyad with the Source is recorded whole.

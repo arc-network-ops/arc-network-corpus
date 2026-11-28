@@ -6,7 +6,7 @@ This is the ARC Network's statement of what it is for and how it is built. It is
 
 We are here to love what is true, together.
 
-From that comes a longing for an intimate planetary culture: a culture in which people and the Earth can be felt as real and precious. When we say intimate, we mean being seen, felt and valued as we are.
+From that comes a longing for an intimate planetary culture: a culture organized around the love of what is true, in which every person and the Earth are seen, felt and valued. When we say intimate, we mean being seen, felt and valued as we are.
 
 The ARC Network is one response to that longing, among many. Its purpose is to build planetary infrastructure for delivering attuned loving presence to anyone who needs it.
 
@@ -102,7 +102,7 @@ A space is one time people meet, such as a practice or a conversation. Circles a
 
 The ARC circle's source is the Source of the ARC. The Source's authority is the authority of authorship, not rank. It covers what belongs in the ARC and whether its structures stay true to their ground. It never extends over anyone's inner life, relationships or private life.
 
-The Source is bound by the Member Agreement as every member is, and takes on more in the Source Agreement. The Source answers to a Safeguarding Council that sits outside the circles. The Source can never be a member of the Council, close it, change what is brought to it, or choose its members alone.
+The Source is bound by the Member Agreement as every member is, and takes on more in the Source Agreement. The Source answers to a Safeguarding Council that sits outside the ARC. The Source can never be a member of the Council, close it, change what is brought to it, or choose its members alone.
 
 ## Entering and leaving
 

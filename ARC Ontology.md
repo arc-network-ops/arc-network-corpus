@@ -263,7 +263,7 @@ A concern about the Source of the ARC goes to the Safeguarding Council. A concer
 
 **The Safeguarding Council is the council the Source of the ARC answers to.**
 
-It sits outside the circles. The Source can never be a member of it, close it, change what is brought to it, or choose its members alone.
+It sits outside the ARC. The Source can never be a member of it, close it, change what is brought to it, or choose its members alone.
 
 ### Stewardship circle
 

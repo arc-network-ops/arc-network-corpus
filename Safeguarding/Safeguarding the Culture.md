@@ -1,184 +1,154 @@
 # Safeguarding the Culture
 
-This is how the ARC Network meets the risk of cultic capture: drift, distortion, harm, and the slow wearing away of what the network is for.
+This is for every member. It names the signs of a culture going wrong, says where a concern goes, and shows how the network can see harm in itself. It is not a guarantee, and it cannot prevent what it describes.
 
-It is for members, for people deciding whether to enter, and for anyone reviewing the ARC from outside. It names what we guard against, what meets it, what is not in place, and the signs that we are failing, so that anyone can point to them. It is not a guarantee. It cannot prevent what it describes.
+## A concern always has somewhere to go
 
-## The thesis
+A concern about the Source of the ARC goes to the Safeguarding Council. A concern about anyone else goes to the Stewardship circle, until the Safeguarding circle is active.
 
-When cultic risk is raised, the first answer is usually structure: a council, a pathway, a code. Structure is necessary, and no amount of it is enough on its own. What we guard against is a pattern of relationship. It can be alive in one dyad, in a small cluster or in a single interior while everything around it looks clean.
+The Council is reached by an email address found in the loom. It sits outside the ARC. The Source can never be a member of it, close it, change what is brought to it, or choose its members alone. A tension about a circle the Source closed goes to the Council too.
 
-What meets it is a stack: the integrity of the Source, the relationships that hold him to account, the structures of the network, the practice done sincerely, and every member's willingness to see the pattern in themselves. Each layer is needed and none works alone. Structure without practice is theater. Practice without sincerity is performance.
+The Stewardship circle tends the whole network's needs; its members are the stewards. A tension about a circle goes to its source, and a tension about that source goes to the source above them.
 
-## We are building culture
+## We build a culture, so we can build a bad one
 
-A cult, in the older sense, is a small culture: a body of practice around a shared sacred orientation. Most living traditions began as one. What makes the modern word frightening is a set of dynamics: charismatic capture, exploitation, control of information, isolation from a person's prior life, suppression of dissent, and a person's own authority being handed to a leader or a group.
+A cult, in the older sense, is a small culture: practice gathered around a shared sacred orientation. Most living traditions began as one. The ARC builds culture too, with shared language and practice, and it shapes the people in it. Calling it "just a network" would hide that, and hiding it is one way the danger grows.
 
-The ARC builds culture. It makes shared language, practice and commitments, and it shapes the people in it. It is a network of practice, not a place people live together. To call it "just a network" would hide what is happening, and hiding it is one of the ways the pattern grows. The question is never whether we are building culture. It is whether the culture we build stays true to what is real.
+Structure is needed and never enough alone, because what we guard against is a pattern of relationship.
 
-## The cultic pattern
+## The cultic pattern turns closeness into control
 
-**The cultic pattern is the turning of intimacy into control and participation into dependency.** It arises wherever a person's own agency is moved onto an idealized other (a leader, a group, a doctrine, an inner image) beyond the borrowing that learning needs; wherever closeness is confused with giving that agency up; wherever relationship becomes a means while still speaking the language of care; and wherever differences in what people know are used to keep all this in place. Where these feed one another, the pattern is alive, whatever the network looks like from outside.
+**The cultic pattern is closeness turned into control, and participation turned into dependency.** It arises where a person's own agency moves onto an idealized other (a leader, a group, a teaching, an inner image) beyond what learning needs; where closeness is confused with giving that agency up; where relationship becomes a means while still speaking the language of care; and where differences in what people know keep all this in place.
 
-This definition is a working one, and it is reviewed as the network grows.
+From inside it can feel like being seen, felt and valued. Its marks: seeing becomes one-sided projection; a person hands outward their capacity to discern and choose; someone performs presence while using the meeting for status, energy, validation or sexual access; the form of the practice is done without sincerity; we project our unclaimed depth onto an idealized figure, and what we cannot bear in ourselves onto outsiders.
 
-Seen from different sides, the pattern is:
+**Orientation is the clearest test.** A person can turn toward what is good and true for its own sake, or toward using whatever appears, love included, for advantage. Each of us has parts in both places, and the form of the practice looks the same either way.
 
-- **A confusion about intimacy.** Seeing becomes one-sided projection. Feeling flows one way. Value is imposed and no longer perceived together. Purpose is possessed and no longer shared. From inside, it can feel like intimacy.
-- **A displacement of agency.** The capacity to discern and choose from one's own ground is handed outward.
-- **Use under cover of relationship.** The forms of presence are performed while someone uses the meeting for status, energy, validation, sexual access, or to settle an old wound by proxy.
-- **The practice without the practice.** The same form, done by people who are not present and not willing to be changed, produces the pattern in the practice's clothes.
-- **A traffic in shadow and belonging.** We project our own unclaimed depth onto an idealized figure, and what we cannot bear in ourselves onto outsiders. Underneath both is a real hunger for a wider circle of kin than modern life gives. Any warm enough gathering can feed that hunger in ways that bind.
+**We arrive carrying it.** The wider culture put the pattern in all of us, along with the reflex to hand authority away. Belonging is precious here, and that makes it a place where the pattern can bind.
 
-**Orientation is the clearest test.** A person can be turned toward what is good, true and beautiful for its own sake, or toward using whatever appears, the forms of love included, for advantage. These are not kinds of people. Each of us has parts in both places, and integrity is the continuing work of bringing more of ourselves into the first. The form of the practice looks the same either way, which is why checking the form is never enough.
+**It can live anywhere:** around the Source, in a cluster, in one dyad, in one person's relation to an image, in the Source's own interior, while everything around it looks clean.
 
-**Members arrive carrying it.** The pattern is not a contamination from outside. The wider culture put it in all of us, in families, schools and workplaces, in the reflex to hand authority away when something feels too big. The hunger for belonging is not a pathology. That makes the belonging the ARC offers both precious and dangerous. Our task is to feed the hunger without binding the one who eats.
+This definition is reviewed as the network grows.
 
-**It can live anywhere.** Around the Source, its most familiar form. In a cluster within the network. In a single dyad. In one person's interior, with an idealized image of someone who does not know it. In the Source's own interior. The pattern belongs to a configuration of relationship, not to a role.
+### What cults share
 
-## What the older models get right
+Robert Jay Lifton's study of thought reform, Steven Hassan's BITE model of behavior, information, thought and emotional control, and Janja Lalich's account of bounded choice describe how the pattern hardens at scale. Information is controlled and the teaching cannot be questioned. Belonging depends on conformity, and warmth is withdrawn from dissent. In-group language stands in for thinking. The world splits into the awake and the asleep. Choices narrow until leaving feels unthinkable, though no one forbids it. A leader's frame is treated as final.
 
-Robert Jay Lifton's study of thought reform, Steven Hassan's of undue influence and Janja Lalich's of bounded choice describe the conditions under which the pattern hardens at scale: control of information, behavior, thought and emotion; choices that narrow until leaving is unthinkable; in-group language that replaces thinking; the world split into the awake and the asleep; a leader's frame treated as final. We take each of them seriously.
+These conditions are not the whole pattern. Meet only the conditions, and the pattern finds a new home. Meet only the pattern, and the conditions harden where no one looks.
 
-The conditions are not the pattern. Address only the conditions and the pattern finds a new home. Address only the pattern and it hardens where no one is looking. Both have to be met.
+## The risks we name
 
-## The risks
+Members are invited to add to this list.
 
-Named so that members, sources, people in roles and the Source can recognize them as they begin. The list is not complete, and members are invited to add to it.
+- **Projection onto the Source.** Members hand him their authority, and stop discerning. Any role with concentrated authority invites this.
+- **Information asymmetry hardening.** The Source knows things members do not. It becomes the pattern when used as leverage, read as attainment, or settled into caste.
+- **Inside and outside hardening.** People inside the ARC come to seem different in kind from people outside, and outsiders carry what the group will not see in itself.
+- **Bad-faith participation.** People come to extract energy, status, sexual access, money or political alignment. We meet this without paranoia, in others and in ourselves.
+- **Sources drifting into junior-Source dynamics.** Sourcing a circle carries creative authority over that circle, never over members' lives. People close to the Source can take on his vocabulary and manner, and members can project onto them.
+- **The Source drifting.** Years of receiving projection can pull him toward self-importance, or toward becoming the role, without his seeing it.
+- **Subnetwork capture.** A cluster hardens into the pattern while the rest looks clean.
+- **Dyadic capture.** The pattern sets in one pairing, and the practice is performed, not done.
+- **Interior capture.** A member is caught by an idealized image of the Source, a source or a teaching, with no one else involved. Only honest self-witness sees it.
+- **Growth outpacing structure.** Structures built for a smaller network produce harm in a larger one.
+- **Dependency.** Members feel the ARC is the only place they can be real, where the practice should make them more capable everywhere else.
+- **Financial extraction.** The most common form of capture: any arrangement, however innocent, that ties money to belonging.
+- **Sexual exploitation.** Power difference, interior vulnerability and unstructured closeness together are a known and devastating risk. No one in a position of relative authority pursues or accepts sexual or romantic involvement with members in their care.
+- **Suppression of dissent.** Dissent is rarely forbidden. It becomes costly: closeness is lost, concerns are recast as pathology, warmth is withdrawn.
+- **Doctrinal ossification.** The Logos is meant to change. Its early wording can harden into scripture.
+- **Self-sealing eschatology.** A large ambition can become the belief that the world's fate depends on ours.
+- **Veneration of the Source.** Members credit him with exceptional consciousness or unique access to truth, and he begins to receive it as accurate.
 
-**Charismatic authority projection.** Members hand their authority, and their unclaimed depth, to the Source. His words weigh more than they should. People defer and stop discerning. Any role with concentrated creative authority invites this.
+**The proximity problem** runs beneath several of these. Closeness to the Source is the network's gradient of access and information, the classic route of manipulation. No structure dissolves it. Our direction: every circle has its own source, each visible on the map, and the Source works to source fewer circles over time.
 
-**Information asymmetry hardening.** The Source knows things about members and the network that members do not. Some of this is unavoidable. It becomes the pattern when it is used as leverage, treated as a sign of attainment, or settles into caste.
+## Money moves power, so we watch it
 
-**In-group and out-group calcification.** Members come to feel that people inside the ARC are different in kind from people outside. The boundary becomes an identity, and outsiders are made to carry what the group cannot bear to see in itself.
+Resourcing sources can bend a culture while looking like care. A stipend can create dependence, so that a person cannot afford to disagree or to leave. People can start sourcing things for the money and not because a need calls them. A funder can steer the network by choosing what to fund. The Source makes the ARC's spending decisions, so money adds to the authority he already carries.
 
-**Bad-faith participation.** A network doing real interior work draws people who want to extract from it: energy, status, sexual access, money, political alignment. The ARC has to recognize this without becoming paranoid or punitive, including the parts of each of us that lean this way.
+What the corpus sets against this:
 
-**Sources and people in roles drifting into junior-Source dynamics.** Every circle has a source, and circles have roles. Sourcing a circle carries real creative authority over that circle and none over members' lives. The risk is that people close to the Source act as derivative authorities, taking on his vocabulary and manner, and that members project onto them.
+- Membership and the way in cost nothing, and membership never depends on what anyone gives.
+- Resources follow value. The network feeds what catches.
+- Stipends come in seasons: Seed, three months; Root, six months; Standing, ongoing.
+- Stipends are paid from one pooled Sources Fund.
+- A season begins only when its months are in hand.
+- The Source's income from the ARC has a cap, set in the Source Agreement.
+- The Source says plainly that he makes the ARC's spending decisions, so that this authority is seen.
 
-**Source integrity drift.** The Source is human. Over years of receiving projection from many people at once, he may drift toward self-importance or toward identifying with the role, and he may not see it. The people who hold him to account must be able to see it first.
+The ARC Network Design Specification, under Resourcing, is the home of these rules. What is missing is listed under what is not in place.
 
-**Subnetwork capture.** A cluster forms in which projection has hardened and the practice has been replaced by its form, while the rest of the network looks clean. The Source may not see it.
+## The Source is the most visible person in the ARC
 
-**Dyadic capture.** The pattern sets in one pairing. The practice is performed and is no longer the practice.
+The person with the most authority should be the easiest to see. So the Source records and transcribes by default wherever he is present in the ARC, dyads included. A dyad with him is recorded whole, unless he says yes to it being off the record. Anyone can ask for a conversation or a space he is in to be off the record, and he can say yes or no. A space that is off the record stays unrecorded even when he is in it.
 
-**Interior capture.** A member is in the pattern with an idealized image of the Source, of a source, or of a teaching, with no one else involved. Only honest self-witness can see it.
+He records because recordings let the network learn from itself and let him be held to account. This guards the culture: what he says in private can be seen. A member who wants to see a recording they were part of asks him. The Safeguarding Council can ask to see any of his recordings. The Recording and Artifacts Agreement and the Source Agreement set this out.
 
-**Growth outpacing structure.** A network held by structures built for a much smaller one will produce harm. Speed itself feeds the pattern.
+## Meeting the pattern is everyone's work
 
-**Member dependency.** Members come to feel the ARC is the only place they can be real. The practice should make people more capable in the rest of their lives, not more reliant on the network.
+Because the pattern can set in anywhere, meeting it cannot sit only with the Source or in structure. It lives in each of us: taking back our projections, sensing the pattern in ourselves and between people, naming what we see when it costs something, and receiving being named.
 
-**Financial extraction.** The most common form of capture. The Source Agreement's cap on his income guards against one version. The wider sign is any arrangement, however innocently framed, that begins to tie money to belonging.
+**The Source's integrity** is the deepest layer and the least verifiable. His relationships of accountability, named in the Source Agreement, sit outside the ARC and outside his control.
 
-**Sexual exploitation.** Power difference, interior vulnerability and unstructured closeness together are a known and devastating risk. The Source, sources, people in roles and anyone in a position of relative authority do not pursue or accept sexual or romantic involvement with members in their care.
+**Structure** in place: the Member Agreement, which binds the Source as it binds every member; the Source Agreement, with its cap, its safeguarding lines and its refusal of veneration; the Safeguarding Council; the Source on the record; the routes for concerns; one source for each circle; and the right to pause or leave at any time.
 
-**Suppression of dissent.** Dissent is rarely forbidden. It becomes costly: dissenters lose closeness, their concerns are recast as their own pathology, warmth is withdrawn.
+**The practice**, done sincerely, works like an immune system. The person across from you is another member, equal and mortal, so you learn that this quality of attention does not belong to the Source. Projection can be noticed, named, set down, or worked with by consent. Years of real mutuality train a felt sense of when it is real. The practice does this only when it is actually done.
 
-**Doctrinal ossification.** The Logos is meant to change. The risk is that early wording hardens into scripture and members defend it against revision.
+**How the ARC is built** helps too: members meet mostly at a distance and live their own lives; practice is bounded in time; weekly pairing spreads closeness across the network; roles answer needs and are not rungs toward the Source; the Logos says of itself that reality has the last word. In-person gatherings need their own care.
 
-**Self-sealing eschatology.** The ARC carries a large ambition. It can turn into the belief that the ARC is the answer and the world's fate depends on ours. Ambition has to stay distinguishable from messianic capture.
+## Signs of drift, and where each goes
 
-**Veneration of the Source.** Members attribute exceptional consciousness or unique access to truth to the Source, and he begins to receive it as accurate.
+The ARC has failed, or is in serious drift, if any of these appear. A sign that involves the Source goes to the Safeguarding Council, whichever list it is in.
 
-### The proximity problem
+### About the Source: these go to the Safeguarding Council
 
-One risk runs beneath several others. Closeness to the Source is the network's live gradient of access and information. That is the classic route of manipulation in every group these models learn from, and the network that names information asymmetry as a warning sign runs on it.
+- **Members cannot disagree with the Source without cost.** Dissenters lose closeness, find concerns recast as pathology, or feel warmth withdrawn.
+- **His relationships of accountability have eroded.** They can no longer call him to account, or he has stopped meeting them and nothing has replaced them.
+- **His income exceeds the cap, or the cap is quietly raised.** Or money around him becomes opaque.
+- **Veneration of the Source grows, and he receives it.**
+- **Growth outpaces structure.**
+- **The Source becomes unreachable to those who hold him to account.** Present, and closed.
 
-No structure dissolves this, and we will not pretend one does. What we commit to is a direction: every circle has its own source, each source is visible on the map, and the Source works to source fewer circles over time. Until the gradient flattens, the problem stands here in plain sight.
+### About anyone else: these go to the Stewardship circle, until the Safeguarding circle is active
 
-## Responsibility is shared
+- **Sources or people in roles act as derivative authorities:** teaching doctrine, deciding membership outside the stated way, receiving veneration, channeling the Source's manner.
+- **A cluster has hardened into the pattern while the rest looks clean.**
+- **Dyads reproduce the pattern,** and it goes unaddressed.
+- **Members pull away from prior relationships, work or family "because of the ARC".**
+- **Members call the ARC their only place to be real, or their only practice that works.**
+- **Sexual or romantic dynamics arise between anyone in authority and members in their care.** A hard line, met at once, however it is framed.
+- **The Logos becomes unrevisable,** or disagreement with it is taken as poor practice.
+- **Eschatology turns messianic:** "outside the ARC" comes to mean outside the saving work.
+- **The routes for concerns are absent, opaque or unused.** Members do not know how to raise a concern, or do not believe it will be received.
+- **The network cannot feel what is alive in it.** Harm is visible from outside and does not register inside.
 
-Because the pattern can set in anywhere, meeting it cannot sit only with the Source, only in structure, or only in the design of the practice. It lives in each person's willingness to:
+When a sign appears, we do not defend the ARC. We receive the sign, name the drift and bring it where it goes. If those routes have eroded, the response is structural: the Source stepping back, growth slowing, or the Source stepping aside.
 
-- keep their own orientation sincere, including seeing the parts of themselves that are not
-- take back their projections, golden and dark
-- sense the pattern in themselves before it does visible damage
-- sense it between people, in a dyad, a circle or around the Source
-- name what they see, even when it costs something
-- receive being named
+## Repair begins between the people involved
 
-Without this, every layer falls back onto the Source, who cannot carry the interior of a whole network.
+When any of us falls short of our commitments, the first response is honest reckoning between the people involved, in good faith and with care. Most ruptures are met this way.
 
-## What meets it
+When a commitment is broken seriously or persistently, the network responds. This may be a direct conversation with the Source of the ARC or the source of the circle concerned, a repair with a third person present, a pause in participation, or removal from the network. The Source of the ARC holds final authority over membership, in consultation with the Stewardship circle, until the Safeguarding circle is active. The Member Agreement sets this out under "What happens if these are broken".
 
-**The Source's integrity.** The deepest layer and the least verifiable. No structure makes up for a Source who has drifted. It is daily work that can fail at any time, and he has to be willing to have failed.
+## What is not in place
 
-**The relationships that hold him to account.** The Source does not keep his integrity alone. He names his relationships of accountability in The Source Agreement. They are outside the ARC and not under his control. This is not proof. It is information, and writing it down binds him to it.
+We say this plainly:
 
-**Structure.** What is in place:
-
-- The Member Agreement, which binds the Source as it binds every member.
-- The Source Agreement, with its income cap, its safeguarding lines and its limits on how the role is used.
-- The Safeguarding Council, which sits outside the circles. A concern about the Source of the ARC goes to the Safeguarding Council. A concern about anyone else goes to the Stewardship circle, until the Safeguarding circle is active. The Stewardship circle tends the whole network's needs; its members are the stewards. The Council is reached by an email address found in the loom, and a tension about a circle the Source closed goes to it too. The Source can never be a member of it, close it, change what is brought to it, or choose its members alone.
-- The Source on the record. The Source records by default wherever he is in the ARC, and the Council can ask to see any of his recordings. The Recording and Artifacts Agreement says how.
-- Clear routes for everything else. A tension about a circle's source goes to the source above them.
-- Membership in consultation. The Source has final authority over membership, and decides about removing a member in consultation with the Stewardship circle, until the Safeguarding circle is active.
-- One source for each circle, and every source visible on the map.
-- The right to leave. Anyone may pause or leave at any time.
-- The refusal of veneration, a commitment in The Source Agreement that any member can hold him to.
-
-**What is not in place.** We say this plainly:
-
-- No one sources the Safeguarding circle. It is a need for a source. Safeguarding for the whole network, sourced by someone other than the Source, does not exist. The Stewardship circle receives concerns about anyone other than the Source in its place.
+- No one sources the Safeguarding circle. Safeguarding for the whole network, sourced by someone other than the Source, does not exist. The Stewardship circle receives concerns about anyone other than the Source in its place.
 - There is no repair route sourced by a Safeguarding circle.
 - There is no protocol for passing the Source role to someone else.
 - There is no formation for people who source circles or take up roles.
 - Financial authority has not moved away from the Source. No one else sources the tending of the ARC's resources.
-- The proximity problem above is unresolved.
+- There is no written policy for how the ARC's money is spent.
+- Who approves a stipend is not set.
+- Who decides the Source's own stipend, or his family's, is not set.
+- How a season ends, or is chosen again, is not set.
+- Members cannot see the ARC's income and spending.
 - No growth thresholds are set.
+- The proximity problem is unresolved.
 
 The Source is responsible for keeping the path to each of these visible and real.
 
-**The practice.** This is the layer most particular to the ARC. Done sincerely, the practice works as an immune system spread through the whole network.
-
-- *It works with projection.* The one holding you is another member, equal and mortal. You find that this quality of attention does not belong to the Source. When projection arises, the practice has a move for it: notice it, name it, set it down, or work with it by consent.
-- *It trains sensitivity.* People who practice real mutuality for years come to feel, in the body, when it is real and when something else is wearing its form. That sense registers drift in the Source, in sources and people in roles, and in oneself.
-- *It uses no one, by its shape.* In the dyad neither person is being used for anything. The form teaches what right relationship feels like.
-
-Its limit is plain. The practice does this only when it is actually being done. The same form without sincerity produces the pattern.
-
-**Telling the truth about it.** This document is public, so anyone can hold the network to it. Each of us brings the pattern with us, and disagreement and concern are part of the practice. Projection is named and worked with.
-
-**How the ARC is built.** Several features guard against the pattern without being designed as defenses: meeting mostly at a distance, so members go home to their own lives; members living in their own places with their own work and relationships; practice bounded in time; weekly pairing that spreads closeness across the network instead of concentrating it; a Source whose relationships of accountability sit outside the network; roles that answer needs and are not rungs toward the Source; entry through relationship and never through payment; a Logos offered as a way of looking, which says of itself that reality has the last word. Where members meet in person, those gatherings need their own care.
-
-## Signs of drift
-
-The ARC has failed, or is in serious drift, if any of the signs below appear. Each is listed with where it goes. If a sign involves the Source, it goes to the Safeguarding Council, whichever list it is in.
-
-### About the Source: these go to the Safeguarding Council
-
-- **Members cannot disagree with the Source without cost.** Dissenters lose closeness, find their concerns recast as pathology, or feel warmth withdrawn.
-- **The Source's relationships of accountability have eroded.** The relationships of accountability named in The Source Agreement can no longer call him to account, or he has stopped meeting them and nothing has replaced them.
-- **The Source's income exceeds the cap, or the cap is quietly raised.** Or money around the Source becomes opaque.
-- **Veneration of the Source grows, and he receives it.**
-- **Growth outpaces structure.** The network grows faster than the structures that hold it.
-- **The Source becomes unreachable to the people who hold him to account.** Present, and closed.
-
-### About anyone else: these go to the Stewardship circle, until the Safeguarding circle is active
-
-- **Sources or people in roles act as derivative authorities.** Teaching doctrine, deciding membership outside the stated way, receiving veneration, taking on the Source's manner as if channeling him.
-- **A cluster has hardened into the pattern while the rest looks clean.** Its members perform the practice, projection has settled, and they turn toward each other and away from the wider network.
-- **Dyads are reproducing the pattern.** A pairing is being used for something other than the practice, and it goes unaddressed.
-- **Members report pulling away from prior relationships, work or family "because of the ARC".**
-- **Members call the ARC their only place to be real, or their only practice that works.**
-- **Sexual or romantic dynamics arise between anyone in authority and members in their care.** A hard line. Any violation brings an immediate response, however it is framed.
-- **The Logos becomes unrevisable.** Members defend its wording against change, or disagreement with a passage is taken as a sign of poor practice.
-- **Eschatology turns messianic.** "Outside the ARC" starts to mean outside the saving work.
-- **The routes for concerns are absent, opaque or unused.** Members do not know how to raise a concern, or do not believe it will be received. The Safeguarding Council is never contacted and no one can say why.
-- **The network cannot feel what is alive in it.** Harm is visible from outside and does not register inside.
-
-When a sign appears, the response is not to defend the ARC. It is to receive the sign, name the drift, and bring it to where it goes. If those routes have eroded, the response is structural: the Source stepping back, growth slowing, or the Source stepping aside.
-
-## When harm has happened
-
-Repair begins by recognizing the impact and giving the affected person back their ground. Their account is received as real, and what happens next is not decided over their head. Responsibility is then discerned without assuming symmetry: role, power and history all matter. Two people can ask for a third person to be present while they find their way back. Depending on what is found, the response may be an apology, a changed boundary, a change in structure, distance, or someone leaving a role or the network.
-
-The order is the person first, then the relationship, and only then the network.
-
 ## The limits of this
 
-Every intention written here can fail, and every layer can wear away. This document makes the commitments visible enough that drift can be recognized, and gives members something to return to when a concern arises.
-
-The ARC's real defense is not in any document. It is in the practice done sincerely, in a Source who can be called to account, in members who can name the pattern in themselves, and in structures that hold when relationships cannot.
+Every intention here can fail, and every layer can wear away. The ARC's real defense is not in a document. It is in the practice done sincerely, a Source who can be called to account, and members who can name the pattern in themselves.
 
 Members are invited to add to the risks, sharpen the signs of drift, and bring what they see.

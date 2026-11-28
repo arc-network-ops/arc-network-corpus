@@ -42,7 +42,7 @@ I am not above the network. I am the member who sources the ARC circle. I answer
 
 ## How I am held to account
 
-**The Safeguarding Council.** A concern about me as Source goes to the Safeguarding Council. Anyone can reach it by an email address found in the loom. The Council sits outside the ARC's circles, and I can never be a member of it. I can never close the Council, change what is brought to it, or choose who sits on it on my own.
+**The Safeguarding Council.** A concern about me as Source goes to the Safeguarding Council. Anyone can reach it by an email address found in the loom. The Council sits outside the ARC, and I can never be a member of it. I can never close the Council, change what is brought to it, or choose who sits on it on my own.
 
 **Safeguarding for the network.** A concern about anyone else goes to the Stewardship circle, until the Safeguarding circle is active. I never source the Safeguarding circle.
 
