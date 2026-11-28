@@ -20,7 +20,9 @@ I am not above the network. I am the member who sources the ARC circle. I answer
 
 **I do not decide my own stipend.** I do not decide any stipend from the ARC for myself or for my family.
 
-**I keep myself on the record.** Wherever I am in the ARC, I record and transcribe by default: one-to-ones, dyads, circles, and spaces. A dyad with me is recorded whole, unless I say yes to it being off the record. I record because recordings let the network learn from itself and let me be held to account. Members give their yes to this when they agree to the Recording and Artifacts Agreement. Anyone can ask for a conversation or a space I am in to be off the record, and it is off the record when I say yes. A space that is off the record stays unrecorded even when I am in it. Depth and retreat-style practice is not recorded by default, and is recorded when I am there. Recordings and transcripts are kept until someone asks for theirs to be removed. I keep them. A member who wants to see a recording they were part of asks me. The Safeguarding Council can ask to see any of them.
+**I keep myself on the record.** Wherever I am in the ARC, I record and transcribe by default, and a dyad with me is recorded whole, unless I say yes to it being off the record. I record so the network can learn from itself and so I can be held to account. A member who wants to see a recording they were part of asks me, and the Safeguarding Council can ask to see any of them. The Recording and Artifacts Agreement sets out the rest.
+
+**I use recordings only for what they are for.** I use them to build the network's systems and to be held to account. I never use them against anyone, and I share no one's words beyond the ARC without their yes.
 
 **I do not cross the safeguarding lines.** I will not pursue or accept sexual or romantic involvement with members in my care. A violation by me is met as any member's would be, and a serious or persistent violation disqualifies me from the role of Source.
 

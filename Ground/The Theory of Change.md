@@ -26,21 +26,29 @@ We do not know how fast this will come, and this is not a forecast. It is the re
 
 ## The bet
 
-We are betting that an intimate planetary culture can be practiced and organized into existence. The bet runs practice first, then the network. It has four links, and each one has to hold.
+We are betting that an intimate planetary culture can be practiced and organized into existence. The bet runs practice first, then the network. It has seven links, and each one has to hold. They make a loop, not a line.
 
-**1. The dyad clarifies desire.** The ARC's practice is dyadic unfolding, two people meeting in turns; the ARC Network Design Specification describes it. It needs no equipment and no shared metaphysics, and it passes from person to person. Practiced over time, it clarifies desire.
+**1. Being met comes first.** The ARC's practice is dyadic unfolding, two people meeting in turns; the ARC Network Design Specification describes it. In the dyad a person is seen, felt and valued, and sees, feels and values another. That meets, in one hour, the need the diagnosis names. It needs no equipment and no shared metaphysics, and it passes from person to person.
 
-**2. Clarified people answer real needs.** A person whose desire has clarified notices what is missing around them: a conversation no one has started, a need that keeps coming back. Sometimes they recognize that it is theirs to answer. We call this sourcing. No one has to be told to do it.
+**2. Being met clarifies desire.** Met again and again over time, a person comes to know what they actually want, beneath what they were taught to want. The practice clarifies desire.
 
-**3. The network lets them coordinate with no one in command.** The ARC is organized as circles of purpose, each with one source. Anyone can name a need. No need is assigned; whoever is drawn to it answers it. Who sources what is visible to everyone. Coordination comes from clarified desire meeting a clear view of what is needed, in place of instruction.
+**3. A shared grammar and purpose.** The Logos names the ground and the longing the ARC grows from, and the ARC Ontology gives a shared language for circles, sources, needs and responses. With them, people whose desire has clarified can recognize one another and see what they are part of.
 
-**4. Resources flow to them.** When people take responsibility for what the network needs, money and other resources can follow them, so that the work does not quietly deplete the people doing it. Resources follow value. They do not create it. The ARC Network Design Specification says how the ARC resources its sources.
+**4. Clarified people answer real needs.** A person whose desire has clarified notices what is missing around them: a conversation no one has started, a need that keeps coming back. Sometimes they recognize that it is theirs to answer. We call this sourcing. No one has to be told to do it.
+
+**5. Formation into sourcing.** Foundations trains people in the practice. Sourcing is learned in relationship, most often by beginning with a single space and taking up more as trust and capacity grow. Over time a clarified person becomes someone able to carry a circle.
+
+**6. The network lets them coordinate with no one in command.** The ARC is organized as circles of purpose, each with one source. Anyone can name a need. No need is assigned; whoever is drawn to it answers it. Who sources what is visible to everyone. Coordination comes from clarified desire meeting a clear view of what is needed, in place of instruction.
+
+**7. Resources flow to them.** When people take responsibility for what the network needs, money and other resources can follow them, so that the work does not quietly deplete the people doing it. Resources follow value. They do not create it. The ARC Network Design Specification says how the ARC resources its sources.
+
+**The loop closes.** What is sourced and resourced makes more places where people can be met: more spaces, more hours in the Weave, more people trained to offer the practice to others. More people are met, and the loop turns again.
 
 **The dyad is the engine, not the whole.** Many practices change people deeply and leave them in the same structures on Monday. Many projects imagine new ways for resources to move through networks, and with no practice that changes people, the old motives come back inside the new design. The ARC joins the two. Neither half works for long without the other, and that joining is the bet.
 
 ## How it spreads
 
-The four links are the engine. This is how we expect what they make to reach further.
+The loop is the engine. This is how we expect what they make to reach further.
 
 **Trust is earned in relationship.** In the ARC, a new way of doing things unfolds in relationship and conversation first. It is tried among people who know one another, talked through, and repaired where it goes wrong. Only then is it built into the loom, the network's app, so that it can scale. The tools carry what relationship has already shown can be trusted. They do not stand in for it.
 
@@ -56,9 +64,9 @@ The means to be present with anyone on Earth, in real time, is in almost every p
 
 This version of the corpus was released on 3 December 2026, the day the loom opened to every member.
 
-- **Link 1.** Members practice in dyads every week through the Weave, and people have completed Foundations, the ARC's eight-week training in the practice.
-- **Link 3.** Much of the coordination still runs through the Source. This is the least proven link.
-- **Link 4.** How the ARC resources its sources is written into the corpus for the first time in this version. It is too early to see whether resources follow.
+- **Links 1 and 2.** Members practice in dyads every week through the Weave, and people have completed Foundations, the ARC's eight-week training in the practice.
+- **Link 6.** Much of the coordination still runs through the Source. This is the least proven link.
+- **Link 7.** How the ARC resources its sources is written into the corpus for the first time in this version. It is too early to see whether resources follow.
 
 ## What would show we are wrong
 

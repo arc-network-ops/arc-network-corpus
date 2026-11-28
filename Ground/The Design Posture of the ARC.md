@@ -1,6 +1,6 @@
 # The Design Posture of the ARC
 
-This text says why the ARC is built the way it is. The ARC Network Design Specification says what is built. Read it when you are about to shape a space, a circle, an agreement or a tool. It should help you ask the right questions of whatever you make.
+This text says why the ARC is built the way it is, and how we build it: the posture we take up in our ongoing participation in the unfolding of the ARC. We are all its co-designers. The ARC Network Design Specification says what is built. Read it when you are about to shape a space, a circle, an agreement or a tool. It should help you ask the right questions of whatever you make.
 
 ## The network serves the space the practice makes
 

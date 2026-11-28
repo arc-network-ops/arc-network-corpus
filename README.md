@@ -11,7 +11,7 @@ This repository is the adopted record of the ARC Network: the slow, versioned la
 - **Agreements/The Recording and Artifacts Agreement:** what is recorded and kept, and how each of us chooses. Signed together with the Member Agreement.
 - **Agreements/The Source Agreement:** what the Source of the ARC commits to beyond the Member Agreement, and how the Source is held to account.
 - **Ground/The Theory of Change:** the bet the ARC is making, and what would show it wrong.
-- **Ground/The Design Posture of the ARC:** why the network is built the way it is.
+- **Ground/The Design Posture of the ARC:** why the network is built the way it is, and the posture we take up as its co-designers.
 - **Ground/Lineage:** the streams of practice and thought the ARC draws on.
 - **Safeguarding/Safeguarding the Culture:** the risks we name, the signs of drift, and where a concern goes.
 
