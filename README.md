@@ -1,66 +1,28 @@
-# The ARC V1 Corpus
+# The ARC Network corpus
 
-This folder is the shared source of truth for the ARC Network as of Version 1. It holds the network specification and every document the specification lists or references — nothing else. If a document here disagrees with the specification, the specification governs. If anything anywhere else disagrees with this folder, this folder governs.
+This repository is the adopted record of the ARC Network: the slow, versioned layer of what the network has adopted. It changes only when the network adopts a change.
 
-Assembled 2026-07-29 from the working corpus, under the decisions recorded in `Refactor Decisions — Daniel — 2026-07-17.md` (Parts 4–7, D21–D43). The working corpus remains the workspace; this folder is what ships.
+## What is in it
 
-## Structure
+- **ARC Network Design Specification:** what the ARC is for and how it is built. Start here.
+- **ARC Ontology:** what each ARC word means.
+- **The Loom:** what the network's app is for and what you can do in it. The document expected to change most often.
+- **Agreements/The Member Agreement:** what members commit to one another.
+- **Agreements/The Recording and Artifacts Agreement:** what is recorded and kept, and how each of us chooses. Signed together with the Member Agreement.
+- **Agreements/The Source Agreement:** what the Source of the ARC commits to beyond the Member Agreement, and how the Source is held to account.
+- **Ground/The Theory of Change:** the bet the ARC is making, and what would show it wrong.
+- **Ground/The Design Posture of the ARC:** why the network is built the way it is.
+- **Ground/Lineage:** the streams of practice and thought the ARC draws on.
+- **Safeguarding/Safeguarding the Culture:** the risks we name, the signs of drift, and where a concern goes.
 
-```
-ARC Network — Design Specification v1.md   the threshold document; start here
-Ground/          why the work exists and what it stands on
-  ARC Intimate Intelligence          (a way of looking at the network as a single body)
-  The Arc of the ARC                  (proposal; growth, authority, and cultural propagation)
-  The Intimacy Equation              (snapshot; canonical in the Logos Text)
-  The Theory of Change
-  The Purpose of the ARC Network
-  Our Fundamental Commitments        (snapshot; canonical in the Logos Text)
-  The Design Posture of the ARC      (snapshot; canonical in the Logos Text)
-  The Logos Text                     (pointer to the public text)
-Practice/        the practice and the ways in
-  The Foundations Curriculum
-  The ARC Entryway                   (entering the ARC; includes the discernment process)
-Agreements/      the covenants
-  The Member Agreement
-  The Source Agreement
-Safeguarding/    the culture's protection
-  Safeguarding the Culture            (formerly Anti-Cult Design Patterns)
-  Protection in Service of Openness
-  Recording in Service of Trust       (included beyond the spec's companion list)
-Roles/           the human roles and how they form
-  The Source
-  The Member
-  The Practice Holder
-  The Practice Holder Formation Pathway
-Resourcing/
-  How the ARC Receives
-Tech/            the technical surface
-  Active/        what is actually running
-    ARC Weekly Weave — Design Specification   (live at arcnetwork.is/weave)
-  Proposed/      shapes of what might be built (direction, not commitment)
-    Source & Need Protocol
-    The Needs & Response System
-    The Practice Intelligence Layer
-    The Weave at Scale
-```
+## Which document governs
 
-## Status conventions
+If documents disagree, the ARC Network Design Specification governs.
 
-- **proposal — direction, not commitment**: The Arc of the ARC and the Tech/Proposed documents. They paint the shape of what might develop. The Weekly Weave is the only live technical system.
-- **snapshot / pointer**: the two Logos Center nodes and the Logos pointer. The public Logos Text at publish.obsidian.md/logos-text always governs; snapshots refresh from it.
+## How it changes
 
-## Known deltas
+The Source of the ARC proposes a new version, saying plainly what changed. Any member may offer a tension about it. Each version is tagged in this repository, and CHANGELOG.md lists what changed.
 
-0. **Beyond the companion list:** The Arc of the ARC, the three role documents (The Source, The Member, The Practice Holder), Recording in Service of Trust, The Practice Intelligence Layer, and The Weave at Scale are included at Daniel's direction although the specification's companion list does not name them. Tech/ carries Active (what runs) and Proposed (direction, not commitment); ARC Intimate Intelligence and The Arc of the ARC live in Ground.
+## The Logos
 
-1. **Renamed: Safeguarding the Culture** (D44, advisor feedback: say what the framework is for). The old name survives as an alias; the v1.0.1 spec carries the new name.
-2. **Naming: patched.** The specification is at v1.0.1 (2026-07-29): the ARC Entryway replaces the Integration Pathway, the culminating conversation is the entry conversation, and the safeguarding companion is Safeguarding the Culture. Naming only; no design change. The published PDF and the live site still carry v1.0 naming until refreshed.
-3. **The Weekly Weave specification is v1.0** — completed 2026-07-29 against the live build and its operating documentation (service live at arcnetwork.is/weave).
-4. **The live discernment packet** at arcnetwork.is/discernment is the source of truth for what circulates to people in discernment; this corpus does not duplicate it.
-5. **The Arc of the ARC** was added 2026-08-07 as a proposal — direction, not commitment. It describes the network's possible institutional development, cultural propagation, authority distribution, and earned growth without fixing the final forms in advance.
-
-## Maintenance
-
-One rule: change canon here first, then let derived surfaces refresh from it. Documents stamp v1.x on release; drafts live in the working corpus, not here. Transcripts, session records, and working intelligence never enter this folder.
-
-*Maintained by Daniel Thorson (Source) with his collaborators, human and artificial.*
+The Logos names the ground the ARC grows out of. It is separate from this corpus and public at logos.arcnetwork.is.

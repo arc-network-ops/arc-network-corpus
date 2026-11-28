@@ -1,80 +1,65 @@
----
-title: The Theory of Change
-version: "1.0"
-date: 2026-07-29
-part_of: ARC V1 Corpus
-author: Daniel Thorson
----
-
 # The Theory of Change
 
-Why dyadic unfolding? Why distributed practice? Of all the things one could do in response to the converging crises of our time, why this?
+Of all the things one could do in response to the crises of our time, why this?
 
-This document is for those who want the strategic logic, not just the philosophical ground.
-
----
+This text gives the reasoning behind the ARC Network: what we think is wrong, the bet we are making, and what would show that the bet is wrong. Apart from the changelog's release date, it is the one text in the corpus that carries dates, so that it can be checked against what happens.
 
 ## The diagnosis
 
-The ARC's diagnosis can be said in one sentence: the problem is intimacy, and the solution is intimacy.
+The problem is intimacy, and so is the answer.
 
-The conditions that enable genuine human encounter — the ability to be truly met by another, to be seen in the fullness of who one is, to be received without conditions — have been progressively eroded across the modern era. This is not a sentiment. It is a structural diagnosis. The erosion is not adjacent to the larger crisis of our time. It is part of its underlying pattern — closer to a generator than a symptom. It shows up in mental health collapse, in political polarization, in the loneliness epidemic, in the inability of institutions to respond to crises, in the failure of trust at every scale.
+By intimacy we mean being seen, felt and valued by another, and seeing, feeling and valuing them in turn. The conditions for it have been wearing away across the modern era. Much of what we call the crisis sits downstream of that loss: loneliness, polarization, failing mental health, institutions that cannot respond, and trust breaking down at every scale.
 
-To work directly on intimacy is to work upstream of nearly every other symptom. To work on those symptoms without addressing intimacy is to spend forever managing what would otherwise resolve itself.
+Systems come in two kinds. In an intimate system the parts are distinct, closely coupled and able to respond to one another. A forest is like this. So is a healthy family. Such systems absorb shocks and renew themselves. In an alienated system the parts are isolated and respond mechanically, like a bureaucracy, or a supply chain held together only by contracts. Such systems break under stress.
 
-## The systems insight
+For centuries the drift has been toward the alienated form, in our institutions, our neighborhoods, our families and our own interiors. Without a way back, every coordination tool fails, and any piece of information can be turned into a weapon.
 
-The distinction worth holding is between intimate systems and alienated systems.
+## The bet
 
-Intimate systems are *complex* in the technical sense: their parts are differentiated, deeply coupled, and capable of mutual response. A forest is intimate. A healthy family is intimate. A working ecosystem is intimate. Such systems are remarkably resilient — they absorb shocks, regenerate, adapt.
+We are betting that an intimate planetary culture can be practiced and organized into existence. The bet runs practice first, then the network. It has four links, and each one has to hold.
 
-Alienated systems are *complicated*: their parts are isolated, weakly coupled, and respond mechanically rather than mutually. A bureaucracy is complicated. An atomized society is complicated. A supply chain held together by contracts and metrics is complicated. Such systems are brittle — they fail catastrophically under stress and cannot regenerate themselves.
+**1. The dyad clarifies desire.** The ARC's practice is dyadic unfolding, two people meeting in turns; the ARC Network Design Specification describes it. It needs no equipment and no shared metaphysics, and it passes from person to person. Practiced over time, it clarifies desire.
 
-The civilizational shift over the last several centuries has been broadly toward the alienated form, at every scale: in our institutions, our communities, our families, our interior lives. The fragility we now face is the predictable consequence of that shift.
+**2. Clarified people answer real needs.** A person whose desire has clarified notices what is missing around them: a conversation no one has started, a need that keeps coming back. Sometimes they recognize that it is theirs to answer. We call this sourcing. No one has to be told to do it.
 
-The movement back toward intimate forms is not a soft project. It is the structural condition for any other meaningful response to the converging crises of our time. Without it, all coordination tools fail and all information becomes weaponizable. With it, much may become possible that currently seems unimaginable.
+**3. The network lets them coordinate with no one in command.** The ARC is organized as circles of purpose, each with one source. Anyone can name a need. No need is assigned; whoever is drawn to it answers it. Who sources what is visible to everyone. Coordination comes from clarified desire meeting a clear view of what is needed, in place of instruction.
 
-## The treatment
+**4. Resources flow to them.** When people take responsibility for what the network needs, money and other resources can follow them, so that the work does not quietly deplete the people doing it. Resources follow value. They do not create it. The ARC Network Design Specification says how the ARC resources its sources.
 
-The ARC's hypothesis is that an intimate planetary culture can be *practiced into existence,* one dyad at a time.
+**The dyad is the engine, not the whole.** Many practices change people deeply and leave them in the same structures on Monday. Many projects imagine new ways for resources to move through networks, and with no practice that changes people, the old motives come back inside the new design. The ARC joins the two. Neither half works for long without the other, and that joining is the bet.
 
-Dyadic unfolding is the simplest possible unit of intimate encounter. Two people meet. One takes space, following and expressing the truth of their present experience. The other holds space in grounded, loving attention, without trying to direct what unfolds. After a time, the roles reverse. Attuned loving presence is the catalyst for unfolding.
+## What already exists
 
-The practice requires no special equipment, no shared metaphysics, no organizational infrastructure beyond two people willing to meet. It can be transmitted person to person. It is not bound by language, geography, or culture.
+The means to be present with anyone on Earth, in real time, is in almost every pocket. It was built for commerce and distraction. It also carries presence, and we use it for that. What has been missing is the trained capacity, a shared purpose and a way to coordinate. Those are what the ARC builds.
 
-When practiced regularly with appropriate formation, it does several things at once. It cultivates the practitioner's capacity for presence. It produces a particular kind of shared experience that bonds the participants into trust. And it spreads, because people who have been genuinely met want to offer that to others. This is not a growth strategy — the encounter is never a means to some other end, and what the practice yields are fruits, not targets. It spreads the way literacy spreads: a capacity that, once acquired, cannot be unacquired and naturally seeks others to share it with.
+## Where the bet stands, December 2026
 
-## The infrastructure thesis
+This version of the corpus was released on 3 December 2026, the day the loom opened to every member.
 
-The opportunity of the present moment is that we now have, for the first time in human history, the technical infrastructure to make this kind of practice available at planetary scale.
+- **Link 1.** Members practice in dyads every week through the Weave, and people have completed Foundations, the ARC's eight-week training in the practice.
+- **Link 3.** Much of the coordination still runs through the Source. This is the least proven link.
+- **Link 4.** How the ARC resources its sources is written into the corpus for the first time in this version. It is too early to see whether resources follow.
 
-Almost everyone on earth carries, in their pocket, a device through which they can be present with another person anywhere on the planet, in real time. This infrastructure was built for other purposes — commerce, entertainment, distraction. But it is also infrastructure for presence, and it can be used as such.
+## What would show we are wrong
 
-What is missing is not the technology. What is missing is the coordination, the shared purpose, and the trained capacity. People longing to be of service to the whole — to the healing of the world — chronically under-recognize that the basic substrate for planetary-scale loving presence already exists in material form. It just needs to be used differently.
+By December 2027 we expect to see:
 
-## The actual work
+- people who finished Foundations still practicing months later
+- gifts to the network turning into things members source
+- most circles sourced by members other than the Source, and fewer sourced by him
+- the network coordinating more, with no growth in anyone telling anyone what to do
+- ruptures between members repaired inside circles, and the Safeguarding circle sourced by someone other than the Source
 
-The ARC does this dyad by dyad, person by person.
+The bet is failing if:
 
-The network begins with a small founding body and grows carefully toward an initial network of around 150 members. Beyond that threshold, it grows one earned doubling at a time. A new phase opens only when there are enough formed practitioners, including Practice Holders, to anchor the field at the next scale, when the coordination infrastructure has proven reliable, and when the felt quality of practice is intact. If at any threshold the quality is degrading, growth pauses — indefinitely if necessary.
+- people are moved by the practice and nothing in their lives or their giving changes
+- needs are named and stay unanswered, or are answered only when the Source asks
+- the practice thins as the network grows, and growth continues anyway
+- organizing takes the attention that was meant for meeting one another
+- the network cannot see harm inside itself until someone outside points to it
 
-The mechanics are concrete. Each week the ARC hosts a Gathering — the heartbeat of the network, the place where the field experiences itself as a whole. Between Gatherings, the network disperses into dyadic practice, routed by the Weekly Weave, the live coordination system that matches members into regular one-to-one practice. And Foundations, an eight-week training in dyadic unfolding, is the vehicle through which new practitioners learn the art — whether or not they later join the ARC.
+If any of these appear, we say so and slow down.
 
-The longing is planetary. The discipline is one step at a time.
+## The discipline
 
-There is no shortcut. An intimate planetary culture cannot be installed top-down, manufactured at scale by capital, or imported from another era. It can only be *practiced into existence,* by people who choose to engage the practice and, in time, carry it to others.
-
-The ARC is an attempt to do exactly that.
-
----
-
-## On rigor
-
-This theory of change is testable. It generates specific, falsifiable predictions: that the practice produces real shifts in those who engage it; that those shifts generate the desire to share the practice with others; that the network can grow without diluting practice quality if the formation of practitioners, including Practice Holders, is sufficient; that the emergent culture, once dense enough, becomes able to sustain and renew itself.
-
-We are watching for evidence in both directions. If the theory is wrong, the practice will not transmit, the culture will not carry itself, and the planetary thesis will fail at its earliest stages. If it is right, the early indicators are visible already, in the small. Both possibilities are taken seriously.
-
-*Daniel Thorson*<br>
-*Source, ARC Network*
-
-<!-- Term candidates for Daniel: names for the diagnosis, if you want one where "Global Intimacy Disorder" was removed. (1) "the intimacy deficit" — plain and structural, hard to romanticize; (2) "the great estrangement" — era-naming, carries the historical sweep of "eroded across the modern era"; (3) "the erosion of encounter" — stays closest to the plain description already in the text and could be capitalized into a term if it earns it. -->
+There is no shortcut. A culture like this cannot be installed from above or bought. It is practiced and organized into existence by people who choose it, one step at a time.

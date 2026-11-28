@@ -1,72 +1,77 @@
----
-title: "ARC Member Agreement"
-version: "1.0"
-created: 2026-05-02
-updated: 2026-07-29
-author: Daniel Thorson
-supersedes: v0.3 (May 2026) when Daniel releases it
----
+# ARC Member Agreement, Version 2
 
-# ARC Member Agreement
+This is what we commit to one another. By signing, we become members of the ARC.
 
-This is what we are committing to one another. By signing, we become members of the ARC.
+## The ground we share
 
-## Our shared purpose
+We are here to love what is true, together. From that comes a longing for an intimate planetary culture, in which people and the Earth come into alignment around that love. The ARC is one response to that longing. The purpose of the ARC is to build planetary infrastructure for delivering attuned loving presence to anyone who needs it.
 
-We are practicing together because we believe that loving presence is real, that intimacy is possible, and that the world needs more of both. We affirm our longing to help create a world in which the need for loving presence can be met, and we take this network — its practice, its people, its integrity, and what is created within it — as our shared responsibility.
+The Logos names the ground that the ARC grows out of. We aren't expected to agree with every claim it makes in order to participate in the ARC. We read it for recognition, and when something in it doesn't ring true, we are invited to bring that into relationship.
 
-## What each of us commits to in our being together
+We take this network, its practice, its people, its integrity, and what is created within it, as our shared responsibility.
 
-**We practice in good faith.** We come to dyads, gatherings, and the rhythms of the network with sincere orientation — present, honest, and willing to be moved.
+## How the ARC holds together
 
-**We tell the truth.** We speak from what we are actually feeling, thinking, and noticing — to our dyad partners, in the group, and to one another in writing. We do not intentionally pretend or deceive.
+The ARC is organized in circles, each held within a larger one. The ARC as a whole is a circle too, held within the larger circle of the Earth. Its purpose is one facet of realizing an intimate planetary culture. Its source is the Source of the ARC, currently Daniel Thorson. The Source of the ARC answers to a Safeguarding Council that sits outside the circles.
 
-**We take responsibility for our own projections.** We notice when our minds are casting others — the Source, Practice Holders, dyad partners, the network itself — into roles they do not occupy. We name what we see in ourselves and work with it. We do not act on it as if it were true.
+Within the ARC, every circle has a purpose and a single source, the person who sources it. Every circle sits inside a larger one, and its purpose is always one facet of realizing that larger purpose. Each circle and each space has a source.
 
-**We receive and offer feedback in relationship.** We are willing to be seen, including when what is seen is hard. We offer feedback honestly and with care. We do not withdraw in silence when something matters.
+Sourcing a circle carries creative authority, which is real authority. Whoever carries it draws trust, attention and resources, and with them real influence. We name this openly so it stays healthy. We expect every source to stay in right relationship with the source above them, honest with them, reachable by them, and open to their tensions. We expect the same of the Source of the ARC toward the Safeguarding Council. The Source's additional commitments are set out in the Source Agreement.
 
-**We hold confidentiality.** What is shared in dyads and small groups stays there, by default, always. We do not share another person's story or process without their explicit consent.
+Every circle is bound by this Member Agreement and may add agreements of its own. A circle's agreements can add to this one and can never relax it. When we join a circle, we accept both its agreements and this one.
 
-**We honor the practice's safeguarding lines.** We do not pursue sexual or romantic dynamics with anyone in our care across asymmetric roles. We do not extract — financially, emotionally, sexually, politically, etc — from one another or from the field.
+## The ten agreements
 
-**We surface concerns rather than carrying them alone.** When something feels off — about the field, about another member, about the Source — we bring it forward, through the channels the network provides or directly to the people who can receive it.
+**1. We practice in good faith.**
 
-**We honor departures.** We respect anyone's choice to pause or to leave, at any time. Departure is a real outcome, honored as such.
+We come to dyads, gatherings, and the rhythms of the network sincerely: present, honest, and willing to be moved.
 
-## What each of us commits to in stewarding the ARC's artifacts and information
+**2. We tell the truth.**
 
-The ARC produces and holds many kinds of artifacts — texts, transcripts, recordings, designs, art, contributions to shared intelligence systems, and the records of our practice together. Some of these artifacts are tender, emerging from intimate practice and creative vulnerability.
+We speak from what we are actually feeling, thinking, and noticing, to our dyad partners, in our circles, and to one another in writing. We do not intentionally pretend or deceive.
 
-The protection we offer one another around these artifacts is not a legal arrangement. It is a covenant — an expression of the love and care we extend to what is being created and to the people creating it. The deeper aspiration is openness: the ARC's vision is to participate in the emergence of an intimate planetary culture in which the conditions of safety might hold a fully exposed field. The protection structures we maintain inside the ARC are a strategic concession to current realities — bad-faith actors, rivalrous dynamics, the vulnerability of art and practice in a world that does not yet know how to receive them.
+**3. We own our projections.**
 
-**We treat artifacts as held within the network's care.** We do not share, copy, paraphrase, or distribute artifacts created or held within the ARC — by the Source, by Practice Holders, by other members, or by ourselves — beyond the network without explicit invitation or guidance. When in doubt, we ask.
+We notice when our minds cast others into roles they do not occupy. We name what we see in ourselves and work with it. We do not act on it as if our projections were true. Owning our projections never asks us to doubt what we actually experience; we bring both into relationship.
 
-**We accept the network's recording structure.** Different spaces in the ARC carry different recording postures — some recorded for the network's collective learning, some protected from recording entirely. The document *Recording in Service of Trust* names the principles and the postures of our recording policy. We enter these containers consenting to the agreement field each one carries.
+**4. We receive and offer feedback.**
 
-**We recognize that different sensitivities are honored.** What is open for one person may need protection for another. Within shared containers, we honor the more reserved threshold rather than the more permissive one. We do not assume that what we would freely share is something others share freely.
+We are willing to be seen, including when what is seen is hard. We offer feedback honestly and with care. We do not withdraw into silence when something matters.
 
-**We receive good faith as the working assumption between us.** We extend good faith to others in the network and trust that good faith is extended to us. We understand that bad-faith violations — willful misuse, weaponization of vulnerable material, extractive translation of the work — are taken seriously and will be responded to.
+**5. We keep confidentiality.**
 
-**We trust that protection serves emergence.** We understand that what may be held tightly now may open later, and that this discernment is held in relationship as the field grows in its capacity.
+What is shared in dyads stays there. We do not share another person's story or process without their explicit consent. The one standing exception, the Source of the ARC's recordings, is set out in the Recording and Artifacts Agreement.
+
+**6. We keep the safeguarding lines.**
+
+We do not pursue sexual or romantic dynamics with anyone in our care across asymmetric roles. We do not extract from one another or from the network, whether financially, emotionally, sexually, or politically. When we are worried for someone's safety, or see harm or abuse, we do not keep it to ourselves. A concern about the Source of the ARC goes to the Safeguarding Council. A concern about anyone else goes to the Stewardship circle, until the Safeguarding circle is active.
+
+**7. We offer our tensions and take our own part into practice.**
+
+When we feel a gap between what is and what ought to be, in a circle, between members, or with a source, we offer it instead of carrying it alone. We bring it to whoever sources what it's about. A tension often carries something of our own: an old fear, a borrowed want, an unmet need. We don't ask the network to resolve what is our responsibility to unfold.
+
+**8. We answer the needs that truly call us.**
+
+Naming a need is an invitation, never an assignment. We answer needs we are truly drawn to, and we let go of the ones that aren't ours without guilt.
+
+**9. We seek perspective, and ask consent before changing a circle.**
+
+We seek perspective from those who source something or are affected by it, and then we act. Perspective never binds us. When what we'd do would change a circle itself (its purpose, its agreements, who it lets in, money or resources held in common, speaking for it in public, bringing in people from outside the ARC) we ask the consent of its source. Silence is not a yes.
+
+**10. Leaving is honored.**
+
+We respect anyone's choice to pause or to leave, at any time.
 
 ## What happens if these are broken
 
-When any of us falls short of these commitments, the first response is honest reckoning between the people involved, in good faith, with care. Most ruptures are met this way and the practice deepens through them.
+When any of us falls short of these commitments, the first response is honest reckoning between the people involved, in good faith and with care. Most ruptures are met this way, and the practice deepens through them.
 
-When a commitment is broken seriously or persistently — particularly the safeguarding lines, or bad-faith violations of artifact stewardship — the network responds. This may include direct conversation with the Source or designated holders, mediation, a pause in participation, or removal from the network. The Source holds final authority over membership, in consultation with appropriate accountability bodies, and exercises that authority in service of the integrity of the field for all members.
+When a commitment is broken seriously or persistently, particularly the safeguarding lines or bad-faith violations of artifact stewardship, the network responds. This may include direct conversation with the Source of the ARC or the source of the circle concerned, a repair with a third person present, a pause in participation, or removal from the network. The Source of the ARC holds final authority over membership, in consultation with the Stewardship circle, until the Safeguarding circle is active, and exercises it in service of the integrity of the network for all members.
 
 ## Our agreement
 
-By signing below, we enter the ARC as members in mutual covenant with one another. Membership is a covenant of practice, relationship, and shared responsibility for the life and integrity of the network. We revise or release this agreement together as the network grows.
+By signing below, we enter the ARC as members in mutual covenant with one another. Membership is a covenant of practice, relationship, and shared responsibility for the life and integrity of the network. Membership never depends on what anyone gives, and the right to leave is absolute.
 
----
+**Leaving.** When we leave the ARC, our place in every circle and role ends with it, and whatever we source passes to the source above until someone takes it up.
 
-Member name: ________________________________
-
-Signature: ____________________________________
-
-Date: __________________
-
----
-
-*ARC Member Agreement — Version 1.0, July 2026*
+**How this agreement changes.** The Source of the ARC proposes a new version to the whole network, saying plainly what has changed. Any of us may offer a tension about it. Each of us takes up a new version by signing it.
