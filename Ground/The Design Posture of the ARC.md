@@ -1,130 +1,104 @@
----
-aliases: [Design Posture, How the ARC Is Sourced, The Design of the ARC]
-version: "1.0"
-status: v1 — snapshot of the canonical Logos Text node
-layer: center
-role: applied-grammar
----
-
-> [!info] Snapshot
-> The canonical home of this text is the public Logos Text at [publish.obsidian.md/logos-text](https://publish.obsidian.md/logos-text/). This copy lives in the V1 Corpus for completeness and refreshes from the canonical; if they differ, the Logos Text governs.
-
 # The Design Posture of the ARC
+
+This text says why the ARC is built the way it is, and how we build it: the posture we take up in our ongoing participation in the unfolding of the ARC. We are all its co-designers. The ARC Network Design Specification says what is built. Read it when you are about to shape a space, a circle, an agreement or a tool. It should help you ask the right questions of whatever you make.
+
+## The network serves the space the practice makes
 
 The ARC is designed in service of the same space it practices.
 
-The dyad makes a place in which a person can appear without being instrumentalized. The network attempts to make that quality of space more available, more trustworthy, and more consequential across distance and scale.
+The dyad makes a place where a person can appear without being used for anything. The network tries to make that space more available and more trustworthy across distance and scale. The form changes as the scale changes. The orientation does not.
 
-The form changes as the scale changes. The orientation does not.
+So the first question of any form is whether it makes that space more possible or less.
 
-## From encounter to network
+## The work begins with encounters, not a program
 
-The first work of the ARC is to help create encounters of real value.
+The first work of the ARC is to help encounters of real value happen.
 
-A person meets someone. The space opens. Something real happens.
+A person meets someone. The space opens. Something real happens. The encounter may be complete in itself, or it may reveal a need, a gift or a collaborator that neither person could have found alone.
 
-The encounter may be complete in itself. It may also reveal a need, a capacity, a collaborator, a practice, or a possibility that neither person could have found alone. Some relationships recur and deepen. Some lead to friendship, contribution, or new forms of work. Others remain singular and still matter.
+The ARC does not prescribe a sequence, and people here are not consumers of a program. We make conditions in which relationships can show what they carry, and help people recognize what they already carry and bring it into relationship with what others carry.
 
-The ARC does not prescribe a sequence. It helps create the conditions in which relationships can disclose what they carry.
+## Much of what we gather was formed elsewhere
 
-The ARC does not seek to turn passive participants into loyal consumers of a program. It seeks to help people recognize what they already carry and place it into relationship with what others carry.
+The ARC did not invent the capacity it gathers. People come formed by many traditions and by ordinary life, and the differences between those traditions carry real knowledge. Lineage names the streams the ARC draws on.
 
-## Recognizing formation that happened elsewhere
+Beneath them we reach for a second simplicity: the capacity to make and inhabit space that uses no one, to stay close without taking over, to love truth without forcing it, and to behold the worth of a life. Part of the network's task is to recognize that capacity wherever it was formed, and to build trust among the people who carry it.
 
-The ARC did not invent the capacity it is gathering.
+## Contribution is invited, never extracted
 
-People have been formed in many schools and circumstances: psychotherapy, contemplative practice, Hakomi, Internal Family Systems, Aletheia, Focusing, spiritual direction, coaching, Circling, recovery, activism, caregiving, friendship, and unnamed forms of ordinary devotion.
+A need becomes visible. Someone feels it. Discernment clarifies whether a response is theirs to make. They take a specific step. The response may be presence, labor, money, teaching, repair, art, or something the network has not learned to name.
 
-These traditions should not be collapsed into one technique. Their differences carry real knowledge.
+Contribution is never the cost of belonging. A form that makes giving a condition of staying has turned against the network it serves.
 
-The ARC reaches for a second simplicity beneath them: the recognizable capacity to make and inhabit non-instrumental space, to remain close without taking over, to love truth without forcing it, and to behold the intrinsic value of a life.
+## The network grows from what catches
 
-The network's task is to recognize, coordinate, and establish trust among people whose formation has often happened elsewhere.
+The ARC does not try to design every project that might come from it. It makes conditions in which people can find one another, build trust and source responses together. Much of what comes from it should stay member-led and never become an ARC program.
 
-## Matching as experiential proof
+A living network, like the living city Jane Jacobs described, grows from many small attempts that no one planned. Many things are tried, and we feed what catches. Resources follow value.
 
-Matching is not merely an administrative function. It is the network's experiential threshold.
+The ARC received its trust in emergence from Occupy. It goes another way in how authority is carried: it gives each circle a source instead of relying on horizontal structure alone.
 
-People should not need to understand or adopt an elaborate worldview before participating. They meet someone. They practice. They discover whether the encounter is valuable.
+## Authority flows through sourcing
 
-The encounter comes before the ideology.
+Every circle has one source: the person who takes creative responsibility for its purpose.
 
-The matching system should know enough to create real possibility and prevent clearly unworkable encounters, but not so much that it turns people into bundles of utility or predetermines what they are for.
+Sourcing carries creative authority, which is real authority. Whoever sources draws trust, attention and resources, and with them influence. We name this openly so it stays healthy. Every circle's source is visible, stays in right relationship with the source above them, and can be questioned and held to account. A source never owns what they source.
 
-The technology coordinates. The people encounter.
+Authority does not stay at the center. It moves into the network as members learn the pattern and take up sourcing, most often beginning with a single space.
 
-## The Intimacy Equation at network scale
+When you shape a form, ask who sources it, and whether the people it touches can see that and reach them.
 
-[[The Logos Center/The Intimacy Equation|The Intimacy Equation]] offers a way to perceive whether the network is becoming intimate rather than merely connected.
+## Relationship first, then tools
 
-**Recognition:** Can people and their capacities become visible without being reduced to profiles?
+New ways of working together begin between people, in conversation and in practice. Only when a pattern has been lived do we build it into the loom, so that it can reach more people than any one conversation can.
 
-**Feeling:** Can the needs, gifts, and consequences moving through the network be felt by those able to respond?
+A tool built before the relationship exists fixes a guess in place. A tool built after it can carry what people have already found to be true. When a form is new, try it by hand first.
 
-**Value:** Can people discern together what matters, beyond popularity, status, and private preference?
+## Start with little, and grow forms as they are needed
 
-**Purpose:** Can the network remain oriented toward renewing sacred world through intimacy rather than toward its own growth and survival?
+Land, buildings and machinery carry demands of their own. Once a network owns heavy things, keeping them going can start to decide what it does, and means bend against values. So the ARC starts with as little physical infrastructure as it can, and grows its forms only as they are needed.
 
-At network scale, these mutualities require systems, agreements, communication, and stewardship. The map may recur across scales, but the responsibilities do not remain identical.
+Before adding something that has to be maintained, ask whether a need has shown itself, and what the new thing will ask of the people who keep it.
 
-## Need, response, and contribution
+## Technology serves encounter
 
-The ARC is not only a place where people receive practice. It is a field that can receive what practice awakens in them.
+Technology can help people find one another across distance. It can also profile, rank and use them.
 
-A need becomes visible. Someone feels it. Discernment clarifies whether a response is theirs to make. They take a vulnerable, specific step.
+The question to ask of a tool is whether it gives attention back to encounter. Automation that frees attention for presence may serve the work. Automation that adds managerial overhead, or turns closeness into data to extract, does not.
 
-The response may be presence, labor, money, hospitality, software, teaching, repair, protection, research, art, local organizing, or something the network has not yet learned to name.
+The loom is built from this posture. Nothing in it chases people, and it ranks no one. Software acting for a person makes a move only at their yes. The Loom describes it.
 
-Contribution is not extracted as the price of belonging. It is invited as an expression of clarified care.
+The instrumental stays in service of the intrinsic.
 
-The network becomes alive as people discover that they are not only recipients of the field. They are participants in its becoming.
+## The network is one body learning to perceive and respond
 
-## Emergence over central planning
+One way to see the ARC is as a single body learning to perceive and respond, with no center directing every part. The Logos says that intimacy deepens as we see, feel and value one another and share a purpose, and that the same pattern recurs within a person, between two people, in a circle and across a network. At the scale of the network it gives four questions:
 
-The ARC is closer in spirit to Occupy than to a traditional training institute.
+- **Seeing.** Can people and their capacities become visible without being reduced to profiles?
+- **Feeling.** Can the needs, gifts and consequences moving through the network be felt by those able to respond?
+- **Valuing.** Can people discern together what matters, beyond popularity, status and private preference?
+- **Shared purpose.** Does the network stay turned toward an intimate planetary culture, and not toward its own growth?
 
-Its purpose is not to centrally design every project that might arise from the network. It is to create conditions in which people can find one another, build trust, perceive what matters, and source responses together.
-
-New circles, forms of care, artistic collaborations, technologies, local communities, institutions, or political responses may emerge. Many should remain member-led formations rather than becoming ARC programs.
-
-The ARC provides relational substrate, not an empire of activities.
-
-## Technology as servant
-
-Technology can help people find one another, remember commitments, coordinate across distance, learn from patterns, and reduce administrative labor.
-
-It can also profile, optimize, surveil, rank, and instrumentalize.
-
-The design question is therefore not simply whether a system is efficient. It is whether the system gives attention back to encounter and supports the intrinsic value it exists to serve.
-
-Automation that releases human attention for presence may serve the work. Automation that creates new managerial overhead or turns intimate life into data extraction does not.
-
-The instrumental remains in service of the intrinsic.
+This is a lens, not a law. Pick the lens up when something has gone flat. Then set it down and return to the people in front of you.
 
 ## Trust requires form
 
-Open participation is not enough.
+Open participation is not enough. Trust requires consent, confidentiality, clear roles, boundaries, accountability, repair, protection from predatory behavior, and real freedom to leave. Agreements, roles, concerns and repair exist in the ARC because of it.
 
-Trust requires consent, confidentiality, role clarity, boundaries, accountability, repair, protection from predatory behavior, and real freedom to exit.
+The ARC will make mistakes. A network working with closeness, vulnerability and human need will meet projection, dependency, injury and failures of judgment. The promise cannot be that this will not happen. The promise is that reality stays more authoritative than the network's picture of itself: that the ARC can receive correction, recognize harm, repair where it can, and change structures that contradict the values they were made to serve.
 
-The ARC will make mistakes. A network working with intimacy, vulnerability, spiritual aspiration, and human need will encounter projection, dependency, ambition, avoidance, injury, and failures of judgment.
+## When a form goes stale, regrow it from its purpose
 
-The promise cannot be that this will not happen.
+When a form stops working, the temptation is to patch it, a rule here and an exception there, until no one can say what it is for. We go back instead to what it is for, and grow it again from there.
 
-The promise must be that reality remains more authoritative than the institution's self-image: that the network remains capable of receiving correction, recognizing harm, repairing where possible, protecting where necessary, and changing structures that contradict the values they were created to serve.
+Michael Levin describes how a living body coheres when each part has its own competence and shared access to a larger goal. The ARC recognizes itself in this, and regrows its forms from their purpose.
 
-## The work remains unfinished
+The ontology changes the same way: the words the ARC uses for its own shapes change as the network learns to participate together.
 
-The longing is stable. The commitments are stable enough to gather around. The structures remain provisional.
+## The work stays unfinished
 
-We name only what is alive enough to describe. We build the next form in contact with actual practice. We do not confuse growth with success or institutional survival with fidelity.
+The longing is stable. The structures keep changing. We build the next form in contact with actual practice, and we do not confuse growth with success.
 
-The ARC succeeds to the degree that the capacity it serves becomes more available in the world—even when what emerges no longer carries the ARC's name.
+The ARC succeeds to the degree that the capacity it serves becomes more available in the world, even when what grows from it no longer carries the ARC's name.
 
-The design is not finished and then inhabited.
-
-It is clarified through being practiced.
-
----
-
-**Adjacencies.** [[The Longing]] · [[Our Fundamental Commitments]] · [[The Logos Center/The Intimacy Equation|The Intimacy Equation]] · [[The Logos Center/The Practice|The Practice]] · [[The Mesa-View]]
+So what this text hands on is not a set of forms. It is the questions to ask of any form you make: what it is for, whether a person can appear in it without being used, who sources it, whether it was lived before it was built, what it will ask of the people who keep it, and whether it can be corrected when it is wrong.
