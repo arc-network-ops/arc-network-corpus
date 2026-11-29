@@ -74,4 +74,4 @@ By signing below, we enter the ARC as members in mutual covenant with one anothe
 
 **Leaving.** When we leave the ARC, our place in every circle and role ends with it, and whatever we source passes to the source above until someone takes it up.
 
-**How this agreement changes.** The Source of the ARC proposes a new version to the whole network, saying plainly what has changed. Any of us may offer a tension about it. Each of us takes up a new version by signing it.
+**How this agreement changes.** The Source of the ARC proposes a new version to the whole network, saying clearly what has changed. Any of us may offer a tension about it. Each of us takes up a new version by signing it.
