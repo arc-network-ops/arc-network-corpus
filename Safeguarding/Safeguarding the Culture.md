@@ -72,7 +72,7 @@ What the corpus sets against this:
 - Stipends are paid from one pooled Sources Fund.
 - A season begins only when its months are in hand.
 - The Source's income from the ARC has a cap, set in the Source Agreement.
-- The Source says plainly that he makes the ARC's spending decisions, so that this authority is seen.
+- The Source says openly that he makes the ARC's spending decisions, so that this authority is seen.
 
 The ARC Network Design Specification, under Resourcing, is the home of these rules. What is missing is listed under what is not in place.
 
@@ -130,7 +130,7 @@ When a commitment is broken seriously or persistently, the network responds. Thi
 
 ## What is not in place
 
-We say this plainly:
+We say this clearly:
 
 - No one sources the Safeguarding circle. Safeguarding for the whole network, sourced by someone other than the Source, does not exist. The Stewardship circle receives concerns about anyone other than the Source in its place.
 - There is no repair route sourced by a Safeguarding circle.
