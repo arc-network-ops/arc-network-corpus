@@ -21,7 +21,7 @@ If documents disagree, the ARC Network Design Specification governs.
 
 ## How it changes
 
-The Source of the ARC proposes a new version, saying plainly what changed. Any member may offer a tension about it. Each version is tagged in this repository, and CHANGELOG.md lists what changed.
+The Source of the ARC proposes a new version, saying clearly what changed. Any member may offer a tension about it. Each version is tagged in this repository, and CHANGELOG.md lists what changed.
 
 ## The Logos
 

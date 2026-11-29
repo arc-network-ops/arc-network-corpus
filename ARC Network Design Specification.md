@@ -80,7 +80,7 @@ A circle opens latent: it has a source, who isn't gathering others. It is bootin
 
 A circle's source cannot leave their own circle. If they step back from sourcing it, the source above sources it until someone takes it up.
 
-A circle closes only by ending, with a line about why. Its own source ends it, in conversation with the source above. The source above may also end it over its source's objection, for breaking the Member Agreement or drifting from the purpose it sits inside, with a word back to its source.
+A circle closes only by ending, with a line about why. Its own source ends it, in conversation with the source above. The source above may also end it over its source's objection, for breaking the Member Agreement or drifting from the purpose it sits inside, in relationship with its source, with clear reasons.
 
 ### Coming into a circle
 

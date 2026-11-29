@@ -10,7 +10,7 @@ I am not above the network. I am the member who sources the ARC circle. I answer
 
 ## What I commit to
 
-**I maintain my own practice.** I do the dyadic unfolding alongside members. I do not exempt myself from what I ask of others. My practice is the ground from which sourcing is possible.
+**I maintain my own practice.** I keep an ongoing practice of dyadic unfolding in my life, within the ARC or with a practitioner outside it. I do not exempt myself from what I ask of others. My practice is the ground from which sourcing is possible.
 
 **I keep my relationships of accountability alive.** My wife, my church community, and the spiritual guides I meet with regularly are part of the infrastructure of the ARC. I will not let these relationships erode under the weight of the work. I will remain reachable to them, physically present and interiorly open, including when what they see is hard for me to hear.
 
@@ -26,7 +26,7 @@ I am not above the network. I am the member who sources the ARC circle. I answer
 
 **I do not cross the safeguarding lines.** I will not pursue or accept sexual or romantic involvement with members in my care. A violation by me is met as any member's would be, and a serious or persistent violation disqualifies me from the role of Source.
 
-**I tend the Logos without ossifying it.** As author of the Logos, I tend the text's integrity, and I commit to keeping it alive: revisable, offered as ways of looking and not as final claims. I will not allow my teachings to become scripture, and I will update them when practice and reflection require it.
+**I tend the Logos without ossifying it.** As author of the Logos, I tend the text's integrity, and I commit to keeping it alive: revisable, offered as ways of looking and not as final claims. I will not let my teachings become fixed, beyond question or held apart from relationship, as if they were the one source of truth or good for their own sake. I will update them when practice and reflection require it.
 
 **I refuse veneration.** When members attribute supernatural qualities, exceptional consciousness, or unique access to truth to me, I will not receive it as accurate. I will name it and redirect it. I am a practitioner-leader, not a guru.
 
@@ -36,13 +36,13 @@ I am not above the network. I am the member who sources the ARC circle. I answer
 
 **I source fewer circles over time.** I say openly which circles I source, and I work to make them fewer.
 
-**I close a circle over its source's objection only on stated grounds.** Those grounds are breaking the Member Agreement, or drifting from the purpose the circle sits inside. I give its source a word back, and a tension about my decision goes to the Safeguarding Council.
+**I close a circle over its source's objection only on stated grounds.** Those grounds are breaking the Member Agreement, or drifting from the purpose the circle sits inside. I do it in relationship with its source, and I give them clear reasons. A tension about my decision goes to the Safeguarding Council.
 
 **I decide about membership in consultation.** I hold final authority over membership. I use it only in consultation with the Stewardship circle, until the Safeguarding circle is active, and in service of the network's integrity for all members.
 
-**I make the ARC's spending decisions until another body takes them up.** I make them until a body arises in the ARC to make them with me or in my place, and I say so plainly, so that this authority is seen.
+**I make the ARC's spending decisions until another body takes them up.** I make them until a body arises in the ARC to make them with me or in my place, and I say so openly, so that this authority is seen.
 
-**I change our agreements in the open.** When I propose a new version of the Member Agreement, I say plainly what has changed. Every tension offered about it gets a word back before I settle the text. I never take silence as a yes. Any change that touches my own authority goes to the Safeguarding Council before I settle it.
+**I change our agreements in the open.** When I propose a new version of the Member Agreement, I say clearly what has changed. I receive every tension, concern and comment offered about it before I settle the text. Any change that touches my own authority goes to the Safeguarding Council before I settle it.
 
 ## How I am held to account
 
