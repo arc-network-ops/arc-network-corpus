@@ -123,7 +123,7 @@ A steward is a member of the Stewardship circle. A host is a member who takes co
 
 A circle begins as a proposal and opens with the consent of the source above. Opening and sourcing are separate: one person may consent to a circle that another person sources.
 
-A circle closes only by ending. Its own source ends it, in conversation with the source above. The source above may also end it over its source's objection, for breaking the Member Agreement or drifting from the purpose it sits inside, with a word back to its source.
+A circle closes only by ending. Its own source ends it, in conversation with the source above. The source above may also end it over its source's objection, for breaking the Member Agreement or drifting from the purpose it sits inside, in relationship with its source, with clear reasons.
 
 ### Coming into a circle
 
@@ -283,4 +283,4 @@ When something breaks between people, the first response is honest reckoning bet
 
 ## How this page changes
 
-Any member may offer a tension about this page to its source, the Source of the ARC. Each version says plainly what changed.
+Any member may offer a tension about this page to its source, the Source of the ARC. Each version says clearly what changed.
