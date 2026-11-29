@@ -2,7 +2,7 @@
 
 ## Version 2.0
 
-Released December 3, 2026. Compared with version 1.
+Released November 28, 2026. Compared with version 1.
 
 ### Added
 
