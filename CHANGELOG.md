@@ -5,7 +5,7 @@
 November 30, 2026. Agreements/The Member Agreement, reshaped by members' tensions before signing opens on December 3.
 
 - The agreements are named as commitments to a practice, which we hope become a description of who we are.
-- Agreement 4 becomes "We share our impact": we tell one another how we are affected, and receive how we affect others.
+- Agreement 4 names feedback as how every living system learns and unfolds; we offer it speaking from how we are affected, and receive it as a gift to the whole.
 - Agreement 5 holds confidentiality in relationship: another person's story or process is passed on only where our relationship makes clear it's welcome, or with every identifying detail removed.
 - Agreement 7 adds that a tension can also carry a real perception others don't yet see.
 - Agreement 8 adds that our yes and our no are both welcome.

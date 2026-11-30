@@ -34,9 +34,9 @@ We speak from what we are actually feeling, thinking, and noticing, to our dyad 
 
 We notice when our minds cast others into roles they do not occupy. We name what we see in ourselves and work with it. We do not act on it as if our projections were true. Owning our projections never asks us to doubt what we actually experience; we bring both into relationship.
 
-**4. We share our impact.**
+**4. We receive and offer feedback.**
 
-We are willing to be seen, including when what is seen is hard. We tell one another, honestly and with care, how we are affected, and we receive how we affect others. We do not withdraw into silence when something matters.
+Feedback is how every living system learns and unfolds, the ARC included. We are willing to be seen, including when what is seen is hard. We offer feedback honestly and with care, speaking from how we are affected, and we receive it as a gift to the whole. We do not withdraw into silence when something matters.
 
 **5. We keep confidentiality.**
 
@@ -52,7 +52,7 @@ When we feel a gap between what is and what ought to be, in a circle, between me
 
 **8. We answer the needs that truly call us.**
 
-Naming a need is an invitation, never an assignment. We answer needs we are truly drawn to, and we let go of the ones that aren't ours without guilt. Our yes and our no are both welcome, to a need, a request, or someone sharing their impact.
+Naming a need is an invitation, never an assignment. We answer needs we are truly drawn to, and we let go of the ones that aren't ours without guilt. Our yes and our no are both welcome, to a need, a request, or an offer of feedback.
 
 **9. We seek perspective, and ask consent before changing a circle.**
 
