@@ -1,6 +1,6 @@
 # ARC Member Agreement, Version 2
 
-This is what we commit to one another. By signing, we become members of the ARC.
+This is what we commit to one another. By signing, we become members of the ARC. These agreements are commitments to a practice. We hope that, through practicing them together, they become simply a description of who we are.
 
 ## The ground we share
 
@@ -14,7 +14,7 @@ We take this network, its practice, its people, its integrity, and what is creat
 
 The ARC is organized in circles, each held within a larger one. The ARC as a whole is a circle too, held within the larger circle of the Earth. Its purpose is one facet of realizing an intimate planetary culture. Its source is the Source of the ARC, currently Daniel Thorson. The Source of the ARC answers to a Safeguarding Council that sits outside the ARC.
 
-Within the ARC, every circle has a purpose and a single source, the person who sources it. Every circle sits inside a larger one, and its purpose is always one facet of realizing that larger purpose. Each circle and each space has a source.
+Within the ARC, every circle and every space has a source, the person who sources it. Each circle's purpose is one facet of realizing the purpose of the circle it sits within.
 
 Sourcing a circle carries creative authority, which is real authority. Whoever carries it draws trust, attention and resources, and with them real influence. We name this openly so it stays healthy. We expect every source to stay in right relationship with the source above them, honest with them, reachable by them, and open to their tensions. We expect the same of the Source of the ARC toward the Safeguarding Council. The Source's additional commitments are set out in the Source Agreement.
 
@@ -36,11 +36,11 @@ We notice when our minds cast others into roles they do not occupy. We name what
 
 **4. We receive and offer feedback.**
 
-We are willing to be seen, including when what is seen is hard. We offer feedback honestly and with care. We do not withdraw into silence when something matters.
+Feedback is how every living system learns and unfolds, the ARC included. We are willing to be seen, including when what is seen is hard. We offer feedback honestly and with care, speaking from how we are affected, and we receive it as a gift to the whole. We do not withdraw into silence when something matters.
 
 **5. We keep confidentiality.**
 
-What is shared in dyads stays there. We do not share another person's story or process without their explicit consent. The one standing exception, the Source of the ARC's recordings, is set out in the Recording and Artifacts Agreement.
+What is shared in dyads is held in confidence. We pass on another person's story or process only where our relationship makes clear it's welcome, or with every identifying detail removed. When in doubt, we ask. The one standing exception, the Source of the ARC's recordings, is set out in the Recording and Artifacts Agreement.
 
 **6. We keep the safeguarding lines.**
 
@@ -48,11 +48,11 @@ We do not pursue sexual or romantic dynamics with anyone in our care across asym
 
 **7. We offer our tensions and take our own part into practice.**
 
-When we feel a gap between what is and what ought to be, in a circle, between members, or with a source, we offer it instead of carrying it alone. We bring it to whoever sources what it's about. A tension often carries something of our own: an old fear, a borrowed want, an unmet need. We don't ask the network to resolve what is our responsibility to unfold.
+When we feel a gap between what is and what ought to be, in a circle, between members, or with a source, we offer it instead of carrying it alone. We bring it to whoever sources what it's about. A tension often carries something of our own: an old fear, a borrowed want, an unmet need. It can also carry a real perception that others don't yet see, and offering it can help the network come into greater harmony. We don't ask the network to resolve what is our responsibility to unfold.
 
 **8. We answer the needs that truly call us.**
 
-Naming a need is an invitation, never an assignment. We answer needs we are truly drawn to, and we let go of the ones that aren't ours without guilt.
+Naming a need is an invitation, never an assignment. We answer needs we are truly drawn to, and we let go of the ones that aren't ours without guilt. Our yes and our no are both welcome, to a need, a request, or an offer of feedback.
 
 **9. We seek perspective, and ask consent before changing a circle.**
 
@@ -64,7 +64,7 @@ We respect anyone's choice to pause or to leave, at any time.
 
 ## What happens if these are broken
 
-When any of us falls short of these commitments, the first response is honest reckoning between the people involved, in good faith and with care. Most ruptures are met this way, and the practice deepens through them.
+When any of us falls short of these commitments, the first response is honest reckoning between the people involved, in good faith and with care. This is how we aim to meet most ruptures, and the practice deepens through them.
 
 When a commitment is broken seriously or persistently, particularly the safeguarding lines or bad-faith violations of artifact stewardship, the network responds. This may include direct conversation with the Source of the ARC or the source of the circle concerned, a repair with a third person present, a pause in participation, or removal from the network. The Source of the ARC holds final authority over membership, in consultation with the Stewardship circle, until the Safeguarding circle is active, and exercises it in service of the integrity of the network for all members.
 
