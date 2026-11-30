@@ -1,5 +1,17 @@
 # Changelog
 
+## Version 2.0.1
+
+November 30, 2026. Agreements/The Member Agreement, reshaped by members' tensions before signing opens on December 3.
+
+- The agreements are named as commitments to a practice, which we hope become a description of who we are.
+- Agreement 4 becomes "We share our impact": we tell one another how we are affected, and receive how we affect others.
+- Agreement 5 holds confidentiality in relationship: another person's story or process is passed on only where our relationship makes clear it's welcome, or with every identifying detail removed.
+- Agreement 7 adds that a tension can also carry a real perception others don't yet see.
+- Agreement 8 adds that our yes and our no are both welcome.
+- Ruptures: "this is how we aim to meet most ruptures."
+- How the ARC holds together says once, more plainly, that every circle and space has a source.
+
 ## Version 2.0
 
 Released November 28, 2026. Compared with version 1.
