@@ -1,5 +1,14 @@
 # Changelog
 
+## Version 2.0.2
+
+November 30, 2026. Agreements/The Member Agreement, from a second round of members' tensions.
+
+- Agreement 3: owning projections is a practice we turn toward ourselves, never a verdict; no one uses "projection" to dismiss another person's experience, especially across differences in power.
+- Agreement 4: at the very least we are open to hearing how we have affected one another; beyond that, feedback is invited, practiced, and offered with consent.
+- Agreement 7: a tension can carry our own part, a real perception, or both, and we hold both with care. The line about not asking the network to resolve our responsibility is removed.
+- Ruptures: we start with our own part; when affected, we can share our impact, ask for repair, set a loving boundary, or bring it to the source. Not every small miss needs a conversation.
+
 ## Version 2.0.1
 
 November 30, 2026. Agreements/The Member Agreement, reshaped by members' tensions before signing opens on December 3.

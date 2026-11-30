@@ -32,11 +32,11 @@ We speak from what we are actually feeling, thinking, and noticing, to our dyad 
 
 **3. We own our projections.**
 
-We notice when our minds cast others into roles they do not occupy. We name what we see in ourselves and work with it. We do not act on it as if our projections were true. Owning our projections never asks us to doubt what we actually experience; we bring both into relationship.
+We notice when we cast others into roles they don't occupy, and we work with what we find in ourselves. This is a practice we turn toward ourselves, never a verdict we hand to someone else: no one uses "projection" to dismiss another person's experience, especially across differences in power. Owning our projections never asks us to doubt what we actually experience.
 
 **4. We receive and offer feedback.**
 
-Feedback is how every living system learns and unfolds, the ARC included. We are willing to be seen, including when what is seen is hard. We offer feedback honestly and with care, speaking from how we are affected, and we receive it as a gift to the whole. We do not withdraw into silence when something matters.
+Feedback is how every living system learns and unfolds, the ARC included. At the very least, we are open to hearing how we have affected one another. Beyond that, we invite feedback and practice receiving it, and we offer it with consent: honestly, with care, and speaking from how we are affected. We do not withdraw into silence when something matters.
 
 **5. We keep confidentiality.**
 
@@ -48,7 +48,7 @@ We do not pursue sexual or romantic dynamics with anyone in our care across asym
 
 **7. We offer our tensions and take our own part into practice.**
 
-When we feel a gap between what is and what ought to be, in a circle, between members, or with a source, we offer it instead of carrying it alone. We bring it to whoever sources what it's about. A tension often carries something of our own: an old fear, a borrowed want, an unmet need. It can also carry a real perception that others don't yet see, and offering it can help the network come into greater harmony. We don't ask the network to resolve what is our responsibility to unfold.
+When we feel a gap between what is and what ought to be, in a circle, between members, or with a source, we offer it instead of carrying it alone, to whoever sources what it's about. A tension can carry something of our own, like an old fear or an unmet need. It can also carry a real perception that others don't yet see. Often it carries both, and we hold both with care.
 
 **8. We answer the needs that truly call us.**
 
@@ -64,7 +64,7 @@ We respect anyone's choice to pause or to leave, at any time.
 
 ## What happens if these are broken
 
-When any of us falls short of these commitments, the first response is honest reckoning between the people involved, in good faith and with care. This is how we aim to meet most ruptures, and the practice deepens through them.
+When any of us falls short of these commitments, we start with our own part: noticing where we were out of integrity, owning it plainly, and making it right where we can. When we are the one affected, we have choices: to share our impact, ask for repair, set a loving boundary, or bring it to the source of the circle. Not every small miss needs a conversation. This is how we aim to meet most ruptures, and the practice deepens through them.
 
 When a commitment is broken seriously or persistently, particularly the safeguarding lines or bad-faith violations of artifact stewardship, the network responds. This may include direct conversation with the Source of the ARC or the source of the circle concerned, a repair with a third person present, a pause in participation, or removal from the network. The Source of the ARC holds final authority over membership, in consultation with the Stewardship circle, until the Safeguarding circle is active, and exercises it in service of the integrity of the network for all members.
 
