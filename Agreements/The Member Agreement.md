@@ -37,7 +37,7 @@ No one is obliged to answer a need, receive feedback, or take part in anything t
 What is shared in dyads is held in confidence. We pass on another person's story or process only where our relationship makes clear it's welcome, or with every identifying detail removed. When in doubt, we ask. The one standing exception, the Source of the ARC's recordings, is set out in the Recording and Artifacts Agreement.
 
 **5. We keep the safeguarding lines.**
-We do not pursue sexual or romantic dynamics with anyone in our care across asymmetric roles. We do not extract from one another or from the network, whether financially, emotionally, sexually, or politically. When we are worried for someone's safety, or see harm or abuse, we do not keep it to ourselves. A concern about the Source of the ARC goes to the Safeguarding Council. A concern about anyone else goes to the Stewardship circle, until the Safeguarding circle is active.
+We do not pursue sexual or romantic dynamics with anyone in our care across asymmetric roles. We do not extract from one another or from the network, whether financially, emotionally, sexually, or politically. When we are worried for someone's safety, or see harm or abuse, we do not keep it to ourselves. For now, a concern about any member goes to the Stewardship circle, and a concern about the Source of the ARC goes to the Safeguarding Council by email. Both can be reached from the loom.
 
 **6. Leaving is honored.**
 We respect anyone's choice to pause or to leave, at any time.
@@ -46,12 +46,8 @@ We respect anyone's choice to pause or to leave, at any time.
 
 When any of us falls short of these agreements, we start with our own part: noticing where we were out of integrity, owning it plainly, and making it right where we can. When we are the one affected, we have choices: to share our impact, ask for repair, set a loving boundary, or bring it to the source of the circle. Not every small miss needs a conversation.
 
-When an agreement is broken seriously or persistently, particularly the safeguarding lines or bad-faith violations of artifact stewardship, the network responds. This may include direct conversation with the Source of the ARC or the source of the circle concerned, a repair with a third person present, a pause in participation, or removal from the network. The Source of the ARC holds final authority over membership, in consultation with the Stewardship circle, until the Safeguarding circle is active, and exercises it in service of the integrity of the network for all members.
+When an agreement is broken seriously or persistently, particularly the safeguarding lines or bad-faith violations of artifact stewardship, the network responds. This may include direct conversation with the Source of the ARC or the source of the circle concerned, a repair with a third person present, a pause in participation, or removal from the network. The Source of the ARC holds final authority over membership, in consultation with the Stewardship circle, and exercises it in service of the integrity of the network for all members.
 
 ## Our agreement
 
 By signing below, we enter the ARC as members, sharing responsibility for the life and integrity of the network. Membership never depends on what anyone gives, and the right to leave is absolute.
-
-**Leaving.** When we leave the ARC, our place in every circle and role ends with it, and whatever we source passes to the source above until someone takes it up.
-
-**How this agreement changes.** The Source of the ARC proposes a new version to the whole network, saying clearly what has changed. Any of us may offer a tension about it. Each of us takes up a new version by signing it.
