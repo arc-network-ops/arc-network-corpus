@@ -8,6 +8,8 @@ December 1, 2026. Agreements/The Member Agreement is made light, so the ARC as a
 - Owning projections, feedback, offering tensions and answering needs are no longer asked of every member; circles may ask them of their own members.
 - That changes to a circle go through its source is now described in How the ARC holds together, rather than listed as an agreement.
 - The closing speaks of members sharing responsibility for the life and integrity of the network.
+- Safeguarding concerns: for now, a concern about any member goes to the Stewardship circle, and a concern about the Source of the ARC goes to the Safeguarding Council by email; both can be reached from the loom.
+- The closing now ends with membership; the paragraphs on leaving and on how the agreement changes are removed.
 
 ## Version 2.0.2
 
