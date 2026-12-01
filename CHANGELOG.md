@@ -1,6 +1,18 @@
 # Changelog
 
-## Version 2.1
+## Version 2.5.1
+
+December 1, 2026. Agreements/The Source Agreement becomes version 2.1, shaped by a close reader's feedback.
+
+- The agreement now opens with Who holds me: relationships of accountability (including the people I practice with each week), an advisory circle whose members the Safeguarding Council knows, the ARC's board as it forms, and the Safeguarding Council.
+- I receive concerns openly.
+- The income cap is $250,000 a year in 2026 dollars, adjusted each year for inflation.
+- Stipend and income become one word, pay; once the board forms, it decides any pay for the Source or his family.
+- "My teachings" becomes "my statements and decisions, and the ideas, commitments and assumptions behind them."
+- The aim on circles is named: sourcing none but the ARC circle itself.
+- A new For now section holds what is transitional: until the board forms the Source sets his own pay in plain sight and today takes nothing from the ARC; spending decisions; and the Stewardship circle holding the network's safeguarding until the Safeguarding circle is active.
+
+## Version 2.5
 
 December 1, 2026. Agreements/The Member Agreement is made light, so the ARC as a whole can hold people at many depths of participation; circles may ask more of their members.
 
