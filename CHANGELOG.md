@@ -1,6 +1,6 @@
 # Changelog
 
-## Version 2.5
+## Version 2.1
 
 December 1, 2026. Agreements/The Member Agreement is made light, so the ARC as a whole can hold people at many depths of participation; circles may ask more of their members.
 
