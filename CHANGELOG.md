@@ -1,5 +1,14 @@
 # Changelog
 
+## Version 2.5
+
+December 1, 2026. Agreements/The Member Agreement is made light, so the ARC as a whole can hold people at many depths of participation; circles may ask more of their members.
+
+- The agreements now rest on sincere good faith, and there are six: we participate in sincere good faith, we are open to our impact, we honor each other's yes and no, we keep confidentiality, we keep the safeguarding lines, and leaving is honored.
+- Owning projections, feedback, offering tensions and answering needs are no longer asked of every member; circles may ask them of their own members.
+- That changes to a circle go through its source is now described in How the ARC holds together, rather than listed as an agreement.
+- The closing speaks of members sharing responsibility for the life and integrity of the network.
+
 ## Version 2.0.2
 
 November 30, 2026. Agreements/The Member Agreement, from a second round of members' tensions.
