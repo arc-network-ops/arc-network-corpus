@@ -1,6 +1,6 @@
 # The Loom
 
-The loom is the ARC Network's app. This document says what the loom is for and what you can do in it. It is the document in the corpus expected to change most often, as the loom does. Like every document here, it changes when the network adopts a change. Where it disagrees with the ARC Network Design Specification, the specification governs.
+The loom is the ARC Network's app. This document says what the loom is for and what you can do in it. It is the document in the corpus expected to change most often, as the loom does. Like every document here, it changes when the network adopts a change. It decides what the app does. What a word means is decided by the ARC Ontology.
 
 ## What it is for
 
@@ -27,7 +27,7 @@ Most members open the loom as a web page on their phone. Sources can also use it
 
 People who are getting to know the ARC are in the Entryway. Membership and the way in cost nothing. There they watch and read, practice, and talk with a host: a member who takes connection calls with people getting to know the ARC. Booking a connection call gives a newcomer their host and a conversation with them.
 
-A newcomer's name and who invited them are seen by their own host, the stewards, and whoever answers their knock. The Stewardship circle tends the whole network's needs; its members are the stewards.
+A newcomer's name and who invited them are seen by their own host, the stewards, and whoever answers their knock. The Stewardship circle tends the whole network's needs. The stewards are the members of it who have accepted that role.
 
 **The knock.** When you are ready, you knock: a short note in your own words. Its words are sealed: only whoever answers your knock reads them, and your path notes only that you knocked. Until an answer reaches you, you can take the knock back, and its words are deleted.
 
