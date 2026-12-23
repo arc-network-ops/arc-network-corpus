@@ -15,9 +15,9 @@ This repository is the adopted record of the ARC Network: the slow, versioned la
 - **Ground/Lineage:** the streams of practice and thought the ARC draws on.
 - **Safeguarding/Safeguarding the Culture:** the risks we name, the signs of drift, and where a concern goes.
 
-## Which document governs
+## Which document decides
 
-If documents disagree, the ARC Network Design Specification governs.
+The one whose matter it is decides. The agreements decide what people promise, the ARC Ontology what a word means, the Design Specification how the ARC is built, and The Loom what the app does. When two differ, the other is corrected.
 
 ## How it changes
 

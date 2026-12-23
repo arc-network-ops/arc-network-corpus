@@ -8,7 +8,7 @@ A concern about the Source of the ARC goes to the Safeguarding Council. A concer
 
 The Council is reached by an email address found in the loom. It sits outside the ARC. The Source can never be a member of it, close it, change what is brought to it, or choose its members alone. A tension about a circle the Source closed goes to the Council too.
 
-The Stewardship circle tends the whole network's needs; its members are the stewards. A tension about a circle goes to its source, and a tension about that source goes to the source above them.
+The Stewardship circle tends the whole network's needs. The stewards are the members of it who have accepted that role. A tension about a circle goes to its source, and for now it is also read by the stewards and the Source of the ARC. A tension about that source goes to the source above them.
 
 ## We build a culture, so we can build a bad one
 

@@ -1,5 +1,22 @@
 # Changelog
 
+## Version 2.6
+
+December 2026. ARC Ontology, with the same words carried into the ARC Network Design Specification, The Loom, Safeguarding the Culture and the README.
+
+- Each page now decides its own matter: the agreements what people promise, the ontology what a word means, the specification how the ARC is built, The Loom what the app does.
+- New words: reach, tie, weaver, entrusting, and being moved by a letter.
+- The Earth is a circle, and so is Reality. The ARC is a circle within a larger one.
+- A dyad is a shared space with no source. Other spaces can be co-sourced, and a space open to people who aren't members waits for a steward's yes.
+- The stewards and the Source of the ARC can see that a dyad or a call is happening, and never who is in it, except for the Weave's pairs, which they look over before each week goes out.
+- A steward is a member of the Stewardship circle who has accepted that role. The stewards receive concerns, and a concern about a steward goes to the other stewards.
+- For now, a tension about a circle is also read by the stewards and the Source of the ARC.
+- Whoever answers a need says it is done, and whoever named it says it is met.
+- Someone is in a circle or isn't. What a member can pause is their Weave.
+- Someone who leaves is a former member and can come back through the Entryway. What passes on, and to whom, is said for circles, spaces, dyads and calls.
+- The Entryway is a person's first tie to the ARC, and the Hosts circle looks after it.
+- A graduate is someone who has finished Foundations with a cohort.
+
 ## Version 2.5.1
 
 December 1, 2026. Agreements/The Source Agreement becomes version 2.1, shaped by a close reader's feedback.

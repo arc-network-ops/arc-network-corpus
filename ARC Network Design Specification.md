@@ -1,6 +1,6 @@
 # ARC Network Design Specification
 
-This is the ARC Network's statement of what it is for and how it is built. It is also the way a newcomer can get to know the network. If another document in the corpus disagrees with this one, this one governs.
+This is the ARC Network's statement of what it is for and how it is built. It is also the way a newcomer can get to know the network. When two documents in the corpus differ, the one whose matter it is decides: the agreements for what people promise, the ARC Ontology for what a word means, this one for how the ARC is built, and The Loom for what the app does.
 
 ## What we are for
 
@@ -42,7 +42,7 @@ It is a peer practice. It isn't therapy or crisis care, and it doesn't replace t
 
 Two people practicing together are a dyad. A dyad is the smallest form the practice takes.
 
-**The weekly rhythm.** Each Saturday the whole network gathers in the Weekly Gathering. Through the week, the Weekly Weave pairs members who ask into dyads. The Weave's purpose is that everyone who asks is met, and that the hour is safe.
+**The weekly rhythm.** Each Saturday the whole network gathers in the Weekly Gathering. Through the week, the Weekly Weave pairs people who ask into dyads. The Weave's purpose is that everyone who asks is met, and that the hour is safe.
 
 **Foundations** is our eight-week training in dyadic unfolding. Its own circle tends it.
 
@@ -52,7 +52,7 @@ The ARC coordinates through need and response. No one is told what to do.
 
 **Tension.** A tension is a felt gap between what is and what ought to be. Part of it is often our own, and that part we take into practice. The rest we offer to whoever sources what it is about. Whoever offers a tension is named.
 
-**Need.** A need is clarified desire placed in a circle's purpose, so that it can be answered. Naming a need is an invitation, never an assignment. Whoever named a need can say it is met or withdraw it.
+**Need.** A need is clarified desire placed in a circle's purpose, so that it can be answered. Naming a need is an invitation, never an assignment. Whoever answers a need says when it is done. It ends when whoever named it says it is met, or withdraws it.
 
 **Response.** A response is a person taking up a need. We answer the needs that truly call us and let go of the rest without guilt.
 
@@ -64,7 +64,7 @@ The ARC coordinates through need and response. No one is told what to do.
 
 ### Circles and sources
 
-The ARC is made of circles of purpose, each inside a larger one. The ARC circle is the whole network, and being a member of it is membership. Its parent circle is the Earth.
+The ARC is made of circles of purpose, each inside a larger one. The ARC circle is the whole network, and being a member of it is membership. The ARC is itself a circle within a larger one: its parent circle is the Earth.
 
 Each circle has one source: the person who takes creative responsibility for its purpose. Others who share the work take named roles in it.
 
@@ -96,7 +96,7 @@ A role is a standing response to a need that keeps coming back. A role comes by 
 
 ### Spaces
 
-A space is one time people meet, such as a practice or a conversation. Circles are not spaces. A circle is a shared purpose, and its spaces are where people meet. Any member can source a space in a circle they are in, or in the Spaces circle. It is the smallest form of sourcing, and the way most people begin.
+A space is one time people meet, such as a practice or a conversation. Circles are not spaces. A circle is a shared purpose, and its spaces are where people meet. Any member can source a space in a circle they are in, or in the Spaces circle. Spaces for the whole network belong to the ARC circle. It is the smallest form of sourcing, and the way most people begin.
 
 ### The Source of the ARC
 
@@ -106,7 +106,7 @@ The Source is bound by the Member Agreement as every member is, and takes on mor
 
 ## Entering and leaving
 
-The Entryway is the way into the ARC. It is open to anyone. Membership and the way in cost nothing. In it you get to know the ARC, and the ARC gets to know you. You watch and read, meet people in practice, and talk with a host, a member who takes connection calls with people getting to know the ARC.
+The Entryway is the way into the ARC. It is open to anyone. Membership and the way in cost nothing. In it you get to know the ARC, and the ARC gets to know you. You watch and read, meet people in practice, and talk with a host, a member who takes connection calls with people getting to know the ARC. The Hosts circle looks after the Entryway.
 
 When you are ready, you knock: a short note in your own words. A knock is answered by the Source of the ARC, or someone the Source entrusts. It is answered yes, let's talk, or not yet.
 
@@ -126,8 +126,8 @@ Where a concern goes:
 
 - A concern about the Source of the ARC goes to the Safeguarding Council. A concern about anyone else goes to the Stewardship circle, until the Safeguarding circle is active.
 - The Council is reached by an email address found in the loom.
-- The Stewardship circle tends the whole network's needs; its members are the stewards.
-- A tension about a circle goes to its source. A tension about that source goes to the source above them. A tension about the Source of the ARC, or about a circle the Source of the ARC closed, goes to the Safeguarding Council.
+- The Stewardship circle tends the whole network's needs. The stewards are the members of it who have accepted that role.
+- A tension about a circle goes to its source. For now it is also read by the stewards and the Source of the ARC. A tension about that source goes to the source above them. A tension about the Source of the ARC, or about a circle the Source of the ARC closed, goes to the Safeguarding Council.
 
 When something breaks between people, the first response is honest reckoning between those involved, in good faith and with care.
 
