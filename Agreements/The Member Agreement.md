@@ -1,4 +1,4 @@
-# ARC Member Agreement, Version 2.5
+# ARC Member Agreement, Version 2.1
 
 This is what we share as members of the ARC. It is light on purpose: the ARC welcomes people at many depths of participation, held together by a longing for an intimate planetary culture. Circles may ask more of their members in order to do what they're there to do, and when we join a circle we take on its agreements too.
 
